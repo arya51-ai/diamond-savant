@@ -1,0 +1,1245 @@
+<!--
+What was merged:
+- DiamondSavant_v2.html prediction/branding/theme
+- dashboard.html live CLV + HR monitoring layout
+- Unified into one production-grade live dashboard powered by /api/dashboard + ds_value_signals.json
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diamond Savant Live</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    :root{
+      --bg:#07090f;
+      --bg2:#0d1117;
+      --bg3:#161b27;
+      --bg4:#1c2333;
+      --panel:rgba(13,17,23,.92);
+      --border:#21304a;
+      --accent:#00d4ff;
+      --accent2:#ff6b35;
+      --green:#00e676;
+      --red:#ff1744;
+      --yellow:#ffd740;
+      --purple:#b388ff;
+      --text:#e8eaf6;
+      --muted:#5a6e8a;
+      --shadow:0 24px 64px rgba(0,0,0,.38);
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:
+      radial-gradient(circle at top left, rgba(0,212,255,.08), transparent 26%),
+      radial-gradient(circle at top right, rgba(0,230,118,.08), transparent 18%),
+      linear-gradient(180deg,#07090f 0%,#09111b 100%);
+      color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;min-height:100%}
+
+    body{padding:18px}
+    .shell{max-width:1520px;margin:0 auto}
+
+    .hero{
+      display:grid;
+      grid-template-columns:1.8fr 1fr;
+      gap:16px;
+      margin-bottom:18px;
+    }
+
+    .hero-card,.metric-card,.panel,.modal-card{
+      background:var(--panel);
+      border:1px solid rgba(33,48,74,.95);
+      border-radius:22px;
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(16px);
+    }
+
+    .hero-card{
+      padding:24px 26px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-card::after{
+      content:"";
+      position:absolute;
+      right:-40px;
+      bottom:-40px;
+      width:190px;
+      height:190px;
+      background:radial-gradient(circle, rgba(0,212,255,.16), transparent 68%);
+      pointer-events:none;
+    }
+
+    .eyebrow{
+      color:var(--accent);
+      font-size:12px;
+      font-weight:800;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      margin-bottom:10px;
+    }
+
+    h1{
+      margin:0 0 10px;
+      font-size:clamp(30px,4.5vw,46px);
+      line-height:1;
+      letter-spacing:.01em;
+    }
+
+    .hero-copy{
+      color:#a8bbd4;
+      max-width:760px;
+      line-height:1.65;
+      font-size:15px;
+    }
+
+    .hero-actions{
+      margin-top:16px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .btn,.ghost-btn{
+      border:none;
+      border-radius:999px;
+      padding:11px 16px;
+      cursor:pointer;
+      font-weight:800;
+      font-size:12px;
+      letter-spacing:.04em;
+      text-transform:uppercase;
+      transition:transform .18s ease, opacity .18s ease, background .18s ease;
+    }
+
+    .btn{background:linear-gradient(135deg,var(--accent),#5be7ff);color:#051019}
+    .ghost-btn{
+      background:rgba(255,255,255,.03);
+      color:var(--text);
+      border:1px solid rgba(255,255,255,.08);
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .btn:hover,.ghost-btn:hover{transform:translateY(-1px);opacity:.92}
+
+    .metric-stack{
+      display:grid;
+      gap:16px;
+    }
+
+    .metric-card{
+      padding:18px 18px 16px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      min-height:112px;
+    }
+
+    .metric-label{
+      color:var(--muted);
+      font-size:11px;
+      text-transform:uppercase;
+      letter-spacing:.12em;
+      font-weight:800;
+      margin-bottom:10px;
+    }
+
+    .metric-value{
+      font-size:30px;
+      font-weight:900;
+      line-height:1;
+      margin-bottom:8px;
+    }
+
+    .metric-sub{
+      color:#9bb0cb;
+      font-size:12px;
+      line-height:1.5;
+    }
+
+    .toolbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:14px;
+      margin-bottom:18px;
+      flex-wrap:wrap;
+    }
+
+    .toolbar-left,.toolbar-right{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border-radius:999px;
+      border:1px solid rgba(33,48,74,.95);
+      background:rgba(255,255,255,.03);
+      font-size:12px;
+      color:#c7d8eb;
+      font-weight:700;
+    }
+
+    .pill strong{color:var(--text)}
+    .pill.live{
+      border-color:rgba(0,230,118,.38);
+      background:rgba(0,230,118,.08);
+      color:#d8ffee;
+    }
+
+    .dot{
+      width:9px;
+      height:9px;
+      border-radius:999px;
+      background:var(--green);
+      box-shadow:0 0 14px rgba(0,230,118,.75);
+      animation:pulse 2s infinite;
+    }
+
+    @keyframes pulse{
+      0%,100%{opacity:1}
+      50%{opacity:.42}
+    }
+
+    .toggle{
+      display:inline-flex;
+      gap:4px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(33,48,74,.95);
+      padding:4px;
+      border-radius:999px;
+    }
+
+    .toggle button{
+      border:none;
+      background:transparent;
+      color:var(--muted);
+      padding:9px 14px;
+      border-radius:999px;
+      cursor:pointer;
+      font-size:12px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.04em;
+    }
+
+    .toggle button.active{
+      background:rgba(0,212,255,.16);
+      color:var(--text);
+    }
+
+    .panel{
+      padding:18px 18px 14px;
+      margin-bottom:18px;
+    }
+
+    .panel-head{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:12px;
+      margin-bottom:14px;
+      flex-wrap:wrap;
+    }
+
+    .panel-title{
+      margin:0;
+      font-size:20px;
+      font-weight:900;
+    }
+
+    .panel-copy{
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.55;
+      margin-top:6px;
+    }
+
+    .games-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+      gap:14px;
+    }
+
+    .game-card{
+      background:rgba(255,255,255,.025);
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:18px;
+      padding:16px;
+      transition:transform .18s ease,border-color .18s ease;
+    }
+
+    .game-card:hover{
+      transform:translateY(-2px);
+      border-color:rgba(0,212,255,.28);
+    }
+
+    .game-top{
+      display:flex;
+      justify-content:space-between;
+      gap:10px;
+      margin-bottom:12px;
+      align-items:flex-start;
+    }
+
+    .game-title{
+      font-size:16px;
+      font-weight:900;
+      margin-bottom:4px;
+    }
+
+    .game-meta{
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.45;
+    }
+
+    .chip-row{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin-top:12px;
+    }
+
+    .chip{
+      display:inline-flex;
+      align-items:center;
+      gap:6px;
+      font-size:11px;
+      font-weight:800;
+      border-radius:999px;
+      padding:6px 10px;
+      text-transform:uppercase;
+      letter-spacing:.04em;
+    }
+
+    .chip.blue{background:rgba(0,212,255,.13);color:var(--accent);border:1px solid rgba(0,212,255,.24)}
+    .chip.green{background:rgba(0,230,118,.12);color:var(--green);border:1px solid rgba(0,230,118,.24)}
+    .chip.orange{background:rgba(255,107,53,.12);color:var(--accent2);border:1px solid rgba(255,107,53,.24)}
+    .chip.yellow{background:rgba(255,215,64,.12);color:var(--yellow);border:1px solid rgba(255,215,64,.24)}
+    .chip.gray{background:rgba(90,110,138,.12);color:#b1c0d4;border:1px solid rgba(90,110,138,.22)}
+
+    .twins{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+      margin-bottom:18px;
+    }
+
+    .table-wrap{
+      overflow:auto;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.06);
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      min-width:760px;
+    }
+
+    th,td{
+      padding:12px 12px;
+      text-align:left;
+      border-bottom:1px solid rgba(255,255,255,.055);
+      white-space:nowrap;
+      font-size:13px;
+    }
+
+    th{
+      position:sticky;
+      top:0;
+      z-index:1;
+      background:var(--bg3);
+      color:var(--muted);
+      font-size:11px;
+      text-transform:uppercase;
+      letter-spacing:.1em;
+      font-weight:900;
+    }
+
+    tr{
+      cursor:pointer;
+      transition:background .16s ease;
+    }
+
+    tbody tr:hover{background:rgba(255,255,255,.03)}
+    tr.edge-hot{background:rgba(0,230,118,.06)}
+    tr.edge-mid{background:rgba(0,212,255,.05)}
+    tr.disagreement{box-shadow:inset 4px 0 0 var(--accent2)}
+
+    .mono{font-variant-numeric:tabular-nums}
+    .pos{color:var(--green);font-weight:800}
+    .neg{color:#ff9aa5;font-weight:800}
+    .muted{color:var(--muted)}
+    .stake{font-weight:800}
+
+    .empty{
+      padding:18px;
+      border-radius:16px;
+      background:rgba(255,255,255,.025);
+      border:1px dashed rgba(255,255,255,.10);
+      color:var(--muted);
+      text-align:center;
+      margin-top:10px;
+    }
+
+    .performance-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+      align-items:stretch;
+    }
+
+    .perf-card{
+      background:rgba(255,255,255,.025);
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:18px;
+      padding:16px;
+    }
+
+    .perf-title{
+      display:flex;
+      justify-content:space-between;
+      gap:8px;
+      align-items:center;
+      margin-bottom:12px;
+    }
+
+    .perf-title h3{
+      margin:0;
+      font-size:16px;
+      font-weight:900;
+    }
+
+    .perf-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:12px;
+      margin-bottom:14px;
+    }
+
+    .perf-stat{
+      background:var(--bg3);
+      border:1px solid rgba(255,255,255,.05);
+      border-radius:14px;
+      padding:12px;
+    }
+
+    .perf-stat span{
+      display:block;
+      color:var(--muted);
+      font-size:11px;
+      text-transform:uppercase;
+      letter-spacing:.08em;
+      font-weight:800;
+      margin-bottom:8px;
+    }
+
+    .perf-stat strong{
+      display:block;
+      font-size:23px;
+      line-height:1;
+      font-weight:900;
+    }
+
+    .chart-wrap{
+      background:var(--bg3);
+      border:1px solid rgba(255,255,255,.05);
+      border-radius:16px;
+      padding:12px;
+      height:220px;
+    }
+
+    .modal{
+      position:fixed;
+      inset:0;
+      background:rgba(4,8,14,.72);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      padding:18px;
+      z-index:30;
+    }
+
+    .modal.open{display:flex}
+
+    .modal-card{
+      width:min(960px,100%);
+      max-height:88vh;
+      overflow:auto;
+      padding:22px;
+    }
+
+    .modal-head{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:flex-start;
+      margin-bottom:18px;
+    }
+
+    .modal-head h3{
+      margin:0 0 6px;
+      font-size:24px;
+      font-weight:900;
+    }
+
+    .modal-sub{
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.55;
+    }
+
+    .close-btn{
+      width:40px;
+      height:40px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.08);
+      background:transparent;
+      color:var(--text);
+      cursor:pointer;
+      font-size:18px;
+      font-weight:900;
+    }
+
+    .modal-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:16px;
+    }
+
+    .detail-card{
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:16px;
+      padding:14px;
+    }
+
+    .detail-card h4{
+      margin:0 0 10px;
+      font-size:13px;
+      text-transform:uppercase;
+      letter-spacing:.08em;
+      color:#b5c7df;
+    }
+
+    .detail-list{
+      display:grid;
+      gap:9px;
+    }
+
+    .detail-row{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:flex-start;
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    .detail-row strong{
+      color:var(--text);
+      text-align:right;
+      font-weight:800;
+    }
+
+    .alert{
+      margin-bottom:16px;
+      padding:12px 14px;
+      border-radius:14px;
+      border:1px solid rgba(255,215,64,.22);
+      background:rgba(255,215,64,.07);
+      color:#ffe79a;
+      font-size:13px;
+      line-height:1.6;
+    }
+
+    @media (max-width:1180px){
+      .hero,.twins,.performance-grid{grid-template-columns:1fr}
+    }
+
+    @media (max-width:760px){
+      body{padding:12px}
+      .hero-card,.metric-card,.panel,.modal-card{border-radius:18px}
+      .panel{padding:16px 14px 12px}
+      .modal-grid,.perf-grid{grid-template-columns:1fr}
+      table{min-width:680px}
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="eyebrow">Diamond Savant Live</div>
+        <h1>One board for CLV and HR edge.</h1>
+        <div class="hero-copy">
+          Monitor both engines in a single live surface: schedule context at the top, CLV value signals and homerun props in parallel, and a unified performance readout below. The dashboard prefers <code>/api/dashboard</code> and falls back to <code>ds_value_signals.json</code> metadata when running statically.
+        </div>
+        <div class="hero-actions">
+          <button class="btn" id="refreshBtn" type="button">Refresh Live Data</button>
+          <a class="ghost-btn" href="DiamondSavant_v2.html" target="_blank" rel="noopener">Open Legacy V2</a>
+        </div>
+      </div>
+      <div class="metric-stack">
+        <div class="metric-card">
+          <div class="metric-label">Live Bankroll</div>
+          <div class="metric-value mono" id="bankrollValue">$--</div>
+          <div class="metric-sub" id="bankrollSub">Waiting for latest engine snapshot</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Last Refresh</div>
+          <div class="metric-value mono" id="lastRefresh">--:--:--</div>
+          <div class="metric-sub" id="refreshSub">No refresh cycle completed yet</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <div class="pill" id="liveSourcePill"><span class="dot"></span><strong id="liveSourceLabel">Connecting…</strong></div>
+        <div class="pill"><span>Schedule</span><strong id="scheduleLabel">Today</strong></div>
+      </div>
+      <div class="toolbar-right">
+        <div class="toggle" role="tablist" aria-label="Visibility Toggle">
+          <button type="button" class="active" id="onlyEvBtn">Only +EV</button>
+          <button type="button" id="showAllBtn">Show All</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="alert" id="staticAlert" hidden>
+      Static mode detected or API unavailable. Serve this file with <code>python -m http.server</code> or FastAPI for the full live schedule grid and modal detail payloads.
+    </div>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2 class="panel-title">Today's Games</h2>
+          <div class="panel-copy">Schedule, venue, probable pitchers, and quick signal badges showing how many CLV and HR opportunities are attached to each matchup.</div>
+        </div>
+      </div>
+      <div class="games-grid" id="gamesGrid"></div>
+      <div class="empty" id="gamesEmpty" hidden>No schedule data available right now.</div>
+    </section>
+
+    <section class="twins">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title">Value Bets</h2>
+            <div class="panel-copy">CLV engine output sorted by edge descending. The table shows live market odds, model probability, suggested stake, and confidence.</div>
+          </div>
+          <div class="chip blue" id="valueCountChip">0 rows</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Game</th>
+                <th>Model %</th>
+                <th>Market Odds</th>
+                <th>Edge %</th>
+                <th>Stake</th>
+                <th>CLV</th>
+                <th>Confidence</th>
+              </tr>
+            </thead>
+            <tbody id="valueTable"></tbody>
+          </table>
+        </div>
+        <div class="empty" id="valueEmpty" hidden>No CLV plays match the current filter.</div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title">HR Props</h2>
+            <div class="panel-copy">Crown-jewel homerun model output with best book, market spread, disagreement highlighting, and current stake sizing.</div>
+          </div>
+          <div class="chip orange" id="hrCountChip">0 rows</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Player</th>
+                <th>Team</th>
+                <th>Best Odds</th>
+                <th>Book</th>
+                <th>Edge %</th>
+                <th>Signal</th>
+                <th>Stake</th>
+              </tr>
+            </thead>
+            <tbody id="hrTable"></tbody>
+          </table>
+        </div>
+        <div class="empty" id="hrEmpty" hidden>No HR props match the current filter.</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2 class="panel-title">Unified Performance Summary</h2>
+          <div class="panel-copy">Two engine cards, one current snapshot. ROI, hit rate, P/L, edge quality, and book coverage stay in sync with the same data source powering the live tables.</div>
+        </div>
+      </div>
+
+      <div class="performance-grid">
+        <div class="perf-card">
+          <div class="perf-title">
+            <h3>CLV Engine</h3>
+            <span class="chip blue" id="clvPerfChip">Value Engine</span>
+          </div>
+          <div class="perf-grid">
+            <div class="perf-stat"><span>ROI</span><strong id="clvRoi">--</strong></div>
+            <div class="perf-stat"><span>Win Rate</span><strong id="clvWinRate">--</strong></div>
+            <div class="perf-stat"><span>Total P/L</span><strong id="clvProfit">--</strong></div>
+            <div class="perf-stat"><span>Avg Edge / CLV</span><strong id="clvEdgeClv">--</strong></div>
+          </div>
+          <div class="chart-wrap"><canvas id="clvChart"></canvas></div>
+        </div>
+
+        <div class="perf-card">
+          <div class="perf-title">
+            <h3>HR Engine</h3>
+            <span class="chip orange" id="hrPerfChip">HR Model</span>
+          </div>
+          <div class="perf-grid">
+            <div class="perf-stat"><span>ROI</span><strong id="hrRoi">--</strong></div>
+            <div class="perf-stat"><span>Win Rate</span><strong id="hrWinRate">--</strong></div>
+            <div class="perf-stat"><span>Total P/L</span><strong id="hrProfit">--</strong></div>
+            <div class="perf-stat"><span>Books Scanned</span><strong id="hrBooksScanned">--</strong></div>
+          </div>
+          <div class="chart-wrap"><canvas id="hrChart"></canvas></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal" id="detailModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div class="eyebrow" id="modalEyebrow">Detail</div>
+          <h3 id="modalTitle">Loading…</h3>
+          <div class="modal-sub" id="modalSubtitle"></div>
+        </div>
+        <button class="close-btn" id="closeModal" type="button">×</button>
+      </div>
+      <div class="modal-grid">
+        <div class="detail-card">
+          <h4>Market Snapshot</h4>
+          <div class="detail-list" id="modalMarket"></div>
+        </div>
+        <div class="detail-card">
+          <h4>Model Breakdown</h4>
+          <div class="detail-list" id="modalModel"></div>
+        </div>
+        <div class="detail-card">
+          <h4>Books Checked</h4>
+          <div class="detail-list" id="modalBooks"></div>
+        </div>
+        <div class="detail-card">
+          <h4>Line Movement</h4>
+          <div class="detail-list" id="modalMovement"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STATE = {
+      showAll: false,
+      dashboard: null,
+      exportMeta: null,
+      charts: {},
+    };
+
+    const REFRESH_MS = 30000;
+
+    function fmtMoney(value) {
+      if (value === null || value === undefined || Number.isNaN(Number(value))) return '$--';
+      return new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency: 'USD',
+        maximumFractionDigits: 2,
+      }).format(Number(value));
+    }
+
+    function fmtPct(value, digits = 1, signed = false) {
+      if (value === null || value === undefined || Number.isNaN(Number(value))) return '--';
+      const n = Number(value);
+      const pct = Math.abs(n) <= 1 ? n * 100 : n;
+      return `${signed && pct > 0 ? '+' : ''}${pct.toFixed(digits)}%`;
+    }
+
+    function fmtOdds(value) {
+      if (value === null || value === undefined || value === '') return '--';
+      const n = Number(value);
+      if (Number.isNaN(n)) return String(value);
+      const rounded = Math.round(n);
+      return rounded > 0 ? `+${rounded}` : `${rounded}`;
+    }
+
+    function sortDesc(rows, key) {
+      return [...rows].sort((a, b) => Number(b?.[key] ?? -999999) - Number(a?.[key] ?? -999999));
+    }
+
+    function hasPositiveEdge(row, key = 'edge') {
+      const value = Number(row?.[key] ?? 0);
+      return value > 0;
+    }
+
+    function sanitizeBookName(name) {
+      return String(name || '').trim().toLowerCase();
+    }
+
+    async function loadDashboard() {
+      const response = await fetch('./api/dashboard', { cache: 'no-store' });
+      if (!response.ok) throw new Error('dashboard fetch failed');
+      return response.json();
+    }
+
+    async function loadExportMeta() {
+      try {
+        const response = await fetch('/ds_value_signals.json', { cache: 'no-store' });
+        if (!response.ok) return null;
+        return response.json();
+      } catch (_) {
+        return null;
+      }
+    }
+
+    function deriveFallbackDashboard(exportMeta) {
+      if (!exportMeta) return null;
+      return {
+        date: exportMeta.date,
+        games: [],
+        value_signals: exportMeta.value_signals || [],
+        hr_props: exportMeta.hr_props || [],
+        performance: {
+          value_engine: exportMeta.performance || {},
+          hr_engine: exportMeta.hr_props_performance || {},
+        },
+        bankroll: exportMeta.performance ? {
+          current_bankroll: exportMeta.performance.current_bankroll,
+          settled_bets: exportMeta.performance.settled_bets,
+        } : {},
+        last_updated: exportMeta.generated_at,
+      };
+    }
+
+    function getLiveSourceLabel(meta) {
+      if (!meta) return 'Unavailable';
+      if (meta.live_odds_source === 'sportsgameodds') return 'SportsGameOdds';
+      const parts = [];
+      if (meta.value_odds_source || meta.odds_source) parts.push(`CLV ${String(meta.value_odds_source || meta.odds_source).replaceAll('_', ' ')}`);
+      if (meta.hr_odds_source) parts.push(`HR ${String(meta.hr_odds_source).replaceAll('_', ' ')}`);
+      return parts.length ? parts.join(' • ') : 'Unavailable';
+    }
+
+    function renderHeader(payload, exportMeta) {
+      const bankroll = payload?.bankroll || {};
+      document.getElementById('bankrollValue').textContent = fmtMoney(bankroll.current_bankroll ?? payload?.performance?.value_engine?.current_bankroll);
+      document.getElementById('bankrollSub').textContent = bankroll.settled_bets != null
+        ? `${bankroll.settled_bets} settled bets tracked`
+        : `Snapshot date ${payload?.date || '--'}`;
+
+      const refreshSource = payload?.last_updated || exportMeta?.generated_at;
+      const refreshDate = refreshSource ? new Date(refreshSource) : new Date();
+      document.getElementById('lastRefresh').textContent = refreshDate.toLocaleTimeString();
+      document.getElementById('refreshSub').textContent = refreshSource
+        ? `Last refresh ${refreshDate.toLocaleDateString()}`
+        : 'Using current local time';
+
+      document.getElementById('scheduleLabel').textContent = payload?.date || 'Today';
+
+      const pill = document.getElementById('liveSourcePill');
+      const label = document.getElementById('liveSourceLabel');
+      const sourceText = getLiveSourceLabel(exportMeta);
+      label.textContent = sourceText;
+      pill.classList.toggle('live', sourceText === 'SportsGameOdds');
+    }
+
+    function renderGames(games) {
+      const grid = document.getElementById('gamesGrid');
+      const empty = document.getElementById('gamesEmpty');
+      grid.innerHTML = '';
+
+      if (!Array.isArray(games) || !games.length) {
+        empty.hidden = false;
+        return;
+      }
+
+      empty.hidden = true;
+      games.forEach(game => {
+        const valueCount = (game.value_signals || []).length;
+        const hrCount = (game.hr_props || []).length;
+        const card = document.createElement('div');
+        card.className = 'game-card';
+        card.innerHTML = `
+          <div class="game-top">
+            <div>
+              <div class="game-title">${game.away || '--'} @ ${game.home || '--'}</div>
+              <div class="game-meta">${game.status || 'Scheduled'} · ${game.time || game.gameTime || '--'} · ${game.venue || 'Venue TBD'}</div>
+            </div>
+            <span class="chip ${valueCount ? 'green' : 'gray'}">${valueCount ? `${valueCount} +EV` : 'Watch'}</span>
+          </div>
+          <div class="game-meta"><strong>Away SP:</strong> ${game.awaySP?.name || '--'}</div>
+          <div class="game-meta"><strong>Home SP:</strong> ${game.homeSP?.name || '--'}</div>
+          <div class="chip-row">
+            <span class="chip ${valueCount ? 'blue' : 'gray'}">${valueCount} CLV bets</span>
+            <span class="chip ${hrCount ? 'orange' : 'gray'}">${hrCount} HR props</span>
+            <span class="chip ${game.lineupConfirmed ? 'yellow' : 'gray'}">${game.lineupConfirmed ? 'Lineups In' : 'Lineups Pending'}</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function edgeRowClass(edge, disagreement) {
+      const e = Number(edge ?? 0);
+      if (disagreement) return 'disagreement';
+      if (e >= 6) return 'edge-hot';
+      if (e >= 3) return 'edge-mid';
+      return '';
+    }
+
+    function renderValueTable(rows) {
+      const body = document.getElementById('valueTable');
+      const empty = document.getElementById('valueEmpty');
+      const chip = document.getElementById('valueCountChip');
+      body.innerHTML = '';
+
+      let items = sortDesc(rows || [], 'edge_pct');
+      if (!STATE.showAll) items = items.filter(row => hasPositiveEdge(row, 'edge_pct'));
+      chip.textContent = `${items.length} rows`;
+
+      if (!items.length) {
+        empty.hidden = false;
+        return;
+      }
+      empty.hidden = true;
+
+      items.forEach(row => {
+        const tr = document.createElement('tr');
+        tr.className = edgeRowClass(row.edge_pct, false);
+        tr.innerHTML = `
+          <td><strong>${row.game || `${row.team || '--'} @ ${row.opponent || '--'}`}</strong></td>
+          <td class="mono">${fmtPct(row.prob)}</td>
+          <td class="mono">${fmtOdds(row.market_odds)}</td>
+          <td class="mono ${Number(row.edge_pct) > 0 ? 'pos' : 'neg'}">${fmtPct(row.edge_pct, 1, true)}</td>
+          <td class="mono stake">${fmtMoney(row.bet_size)}</td>
+          <td class="mono">${fmtPct(row.clv_pct)}</td>
+          <td>${row.confidence || '--'}</td>
+        `;
+        tr.addEventListener('click', () => openModal({
+          eyebrow: 'CLV Engine',
+          title: row.title || `${row.team || '--'} ML`,
+          subtitle: `${row.game || ''} · ${row.bookmaker || 'Market'}`,
+          market: [
+            ['Market Odds', fmtOdds(row.market_odds)],
+            ['Fair Odds', fmtOdds(row.fair_odds)],
+            ['Edge', fmtPct(row.edge_pct, 1, true)],
+            ['Stake', fmtMoney(row.bet_size)],
+            ['CLV', fmtPct(row.clv_pct)],
+          ],
+          model: [
+            ['Model Probability', fmtPct(row.prob)],
+            ['No-Vig Probability', fmtPct(row.no_vig_prob)],
+            ['Implied Probability', fmtPct(row.implied_prob)],
+            ['Expected Value', fmtPct(row.ev_pct, 1, true)],
+            ['Confidence', row.confidence || '--'],
+          ],
+          books: [
+            { label: 'Bookmaker', value: row.bookmaker || '--' },
+            { label: 'FanDuel', value: fmtOdds(row.fd_odds) },
+            { label: 'DraftKings', value: fmtOdds(row.dk_odds) },
+          ],
+          movement: row.clv_american != null
+            ? [{ label: 'Closing Diff', value: fmtOdds(row.clv_american) }]
+            : [{ label: 'Closing Diff', value: 'Unavailable' }],
+        }));
+        body.appendChild(tr);
+      });
+    }
+
+    function normalizeBooks(row) {
+      const books = row.all_books || row.books || [];
+      if (!Array.isArray(books) || !books.length) return [{ label: 'Books', value: 'No book breakdown available' }];
+      return books.map(book => {
+        if (typeof book === 'string') return { label: book, value: '--' };
+        return {
+          label: book.book || book.sportsbook || 'Book',
+          value: fmtOdds(book.odds),
+        };
+      });
+    }
+
+    function normalizeMovement(row) {
+      const moves = row.line_movements || [];
+      if (!Array.isArray(moves) || !moves.length) return [{ label: 'Line Movement', value: 'No recent movement available' }];
+      return moves.map(move => ({
+        label: `${move.book || 'Book'} ${move.timestamp || ''}`.trim(),
+        value: `${fmtOdds(move.old_odds)} → ${fmtOdds(move.new_odds)}${move.movement != null ? ` (${move.movement > 0 ? '+' : ''}${move.movement})` : ''}`,
+      }));
+    }
+
+    function renderHrTable(rows) {
+      const body = document.getElementById('hrTable');
+      const empty = document.getElementById('hrEmpty');
+      const chip = document.getElementById('hrCountChip');
+      body.innerHTML = '';
+
+      let items = sortDesc(rows || [], 'edge');
+      if (!STATE.showAll) items = items.filter(row => hasPositiveEdge(row, 'edge'));
+      chip.textContent = `${items.length} rows`;
+
+      if (!items.length) {
+        empty.hidden = false;
+        return;
+      }
+      empty.hidden = true;
+
+      items.forEach(row => {
+        const disagreement = Boolean(row.disagreement || row.is_disagreement_opportunity);
+        const tr = document.createElement('tr');
+        tr.className = edgeRowClass(row.edge, disagreement);
+        tr.innerHTML = `
+          <td><strong>${row.player || '--'}</strong></td>
+          <td>${row.team || '--'}</td>
+          <td class="mono">${fmtOdds(row.best_odds || row.odds)}</td>
+          <td>${row.best_book || row.sportsbook || '--'}</td>
+          <td class="mono ${Number(row.edge) > 0 ? 'pos' : 'neg'}">${fmtPct(row.edge, 1, true)}</td>
+          <td>${disagreement ? '<span class="chip orange">Disagreement</span>' : '<span class="chip blue">Standard</span>'}</td>
+          <td class="mono stake">${fmtMoney(row.stake)}</td>
+        `;
+        tr.addEventListener('click', () => openModal({
+          eyebrow: 'HR Engine',
+          title: `${row.player || '--'} HR`,
+          subtitle: `${row.team || '--'} vs ${row.opponent || '--'} · ${row.game || ''}`,
+          market: [
+            ['Best Odds', fmtOdds(row.best_odds || row.odds)],
+            ['Best Book', row.best_book || row.sportsbook || '--'],
+            ['Market Avg', fmtOdds(row.avg_odds)],
+            ['Edge', fmtPct(row.edge, 1, true)],
+            ['Market Spread', fmtOdds(row.market_spread)],
+          ],
+          model: [
+            ['Model Probability', fmtPct(row.model_prob)],
+            ['Implied Probability', fmtPct(row.implied_prob)],
+            ['Stake', fmtMoney(row.stake)],
+            ['Books Checked', String(row.books_checked || (row.books || []).length || 0)],
+            ['Signal', disagreement ? 'Disagreement / soft market' : 'Standard market'],
+          ],
+          books: normalizeBooks(row),
+          movement: normalizeMovement(row),
+        }));
+        body.appendChild(tr);
+      });
+    }
+
+    function renderPerformance(payload) {
+      const valuePerf = payload?.performance?.value_engine || payload?.performance || {};
+      const hrPerf = payload?.performance?.hr_engine || payload?.hr_props_performance || {};
+      const hrRows = payload?.hr_props || [];
+
+      document.getElementById('clvRoi').textContent = fmtPct(valuePerf.roi_pct ?? valuePerf.roi);
+      document.getElementById('clvWinRate').textContent = fmtPct(valuePerf.win_rate);
+      document.getElementById('clvProfit').textContent = fmtMoney(valuePerf.total_pnl ?? valuePerf.total_profit);
+      document.getElementById('clvEdgeClv').textContent = `${fmtPct(valuePerf.avg_edge_pct)} / ${fmtPct(valuePerf.avg_clv_pct)}`;
+
+      document.getElementById('hrRoi').textContent = fmtPct(hrPerf.roi);
+      document.getElementById('hrWinRate').textContent = fmtPct(hrPerf.win_rate ?? null);
+      document.getElementById('hrProfit').textContent = fmtMoney(hrPerf.total_profit);
+
+      const booksScanned = new Set(
+        hrRows.flatMap(row => {
+          const books = row.all_books || row.books || [];
+          if (!Array.isArray(books)) return [];
+          return books.map(book => typeof book === 'string' ? book : (book.book || book.sportsbook || ''));
+        }).filter(Boolean)
+      ).size;
+      document.getElementById('hrBooksScanned').textContent = booksScanned || '--';
+
+      renderCharts({
+        clv: {
+          labels: ['ROI', 'Win Rate', 'Avg Edge', 'Avg CLV'],
+          values: [
+            pctToChart(valuePerf.roi_pct ?? valuePerf.roi),
+            pctToChart(valuePerf.win_rate),
+            pctToChart(valuePerf.avg_edge_pct),
+            pctToChart(valuePerf.avg_clv_pct),
+          ],
+          colors: ['#00d4ff', '#00e676', '#ffd740', '#b388ff'],
+        },
+        hr: {
+          labels: ['ROI', 'Profit', 'Staked', 'Books'],
+          values: [
+            pctToChart(hrPerf.roi),
+            absChart(hrPerf.total_profit),
+            absChart(hrPerf.total_staked),
+            booksScanned || 0,
+          ],
+          colors: ['#ff6b35', '#00e676', '#00d4ff', '#ffd740'],
+        },
+      });
+    }
+
+    function pctToChart(value) {
+      if (value === null || value === undefined || Number.isNaN(Number(value))) return 0;
+      const n = Number(value);
+      return Math.abs(n) <= 1 ? Math.round(n * 1000) / 10 : n;
+    }
+
+    function absChart(value) {
+      if (value === null || value === undefined || Number.isNaN(Number(value))) return 0;
+      return Math.abs(Number(value));
+    }
+
+    function renderCharts(config) {
+      renderChart('clvChart', config.clv);
+      renderChart('hrChart', config.hr);
+    }
+
+    function renderChart(canvasId, config) {
+      const ctx = document.getElementById(canvasId).getContext('2d');
+      if (STATE.charts[canvasId]) STATE.charts[canvasId].destroy();
+      STATE.charts[canvasId] = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: config.labels,
+          datasets: [{
+            data: config.values,
+            backgroundColor: config.colors,
+            borderRadius: 10,
+            borderSkipped: false,
+          }],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              backgroundColor: '#0d1117',
+              borderColor: '#21304a',
+              borderWidth: 1,
+            },
+          },
+          scales: {
+            x: {
+              ticks: { color: '#8ea7c4', font: { size: 11, weight: '700' } },
+              grid: { display: false },
+            },
+            y: {
+              ticks: { color: '#5a6e8a', font: { size: 10 } },
+              grid: { color: 'rgba(255,255,255,.06)' },
+            },
+          },
+        },
+      });
+    }
+
+    function renderDetailList(targetId, items) {
+      const el = document.getElementById(targetId);
+      el.innerHTML = (items || []).map(([label, value]) => `
+        <div class="detail-row"><span>${label}</span><strong>${value}</strong></div>
+      `).join('') || '<div class="detail-row"><span>Data</span><strong>Unavailable</strong></div>';
+    }
+
+    function renderObjectList(targetId, items) {
+      const el = document.getElementById(targetId);
+      el.innerHTML = (items || []).map(item => `
+        <div class="detail-row"><span>${item.label}</span><strong>${item.value}</strong></div>
+      `).join('') || '<div class="detail-row"><span>Data</span><strong>Unavailable</strong></div>';
+    }
+
+    function openModal(detail) {
+      document.getElementById('modalEyebrow').textContent = detail.eyebrow || 'Detail';
+      document.getElementById('modalTitle').textContent = detail.title || 'Detail';
+      document.getElementById('modalSubtitle').textContent = detail.subtitle || '';
+      renderDetailList('modalMarket', detail.market || []);
+      renderDetailList('modalModel', detail.model || []);
+      renderObjectList('modalBooks', detail.books || []);
+      renderObjectList('modalMovement', detail.movement || []);
+      document.getElementById('detailModal').classList.add('open');
+      document.getElementById('detailModal').setAttribute('aria-hidden', 'false');
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').classList.remove('open');
+      document.getElementById('detailModal').setAttribute('aria-hidden', 'true');
+    }
+
+    async function refreshAll() {
+      let payload = null;
+      let exportMeta = await loadExportMeta();
+
+      try {
+        payload = await loadDashboard();
+        document.getElementById('staticAlert').hidden = true;
+      } catch (_) {
+        payload = deriveFallbackDashboard(exportMeta);
+        document.getElementById('staticAlert').hidden = false;
+      }
+
+      if (!payload) {
+        document.getElementById('staticAlert').hidden = false;
+        return;
+      }
+
+      STATE.dashboard = payload;
+      STATE.exportMeta = exportMeta;
+
+      renderHeader(payload, exportMeta);
+      renderGames(payload.games || []);
+      renderValueTable(payload.value_signals || []);
+      renderHrTable(payload.hr_props || []);
+      renderPerformance(payload);
+    }
+
+    document.getElementById('onlyEvBtn').addEventListener('click', () => {
+      STATE.showAll = false;
+      document.getElementById('onlyEvBtn').classList.add('active');
+      document.getElementById('showAllBtn').classList.remove('active');
+      renderValueTable(STATE.dashboard?.value_signals || []);
+      renderHrTable(STATE.dashboard?.hr_props || []);
+    });
+
+    document.getElementById('showAllBtn').addEventListener('click', () => {
+      STATE.showAll = true;
+      document.getElementById('showAllBtn').classList.add('active');
+      document.getElementById('onlyEvBtn').classList.remove('active');
+      renderValueTable(STATE.dashboard?.value_signals || []);
+      renderHrTable(STATE.dashboard?.hr_props || []);
+    });
+
+    document.getElementById('refreshBtn').addEventListener('click', refreshAll);
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    document.getElementById('detailModal').addEventListener('click', (event) => {
+      if (event.target.id === 'detailModal') closeModal();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeModal();
+    });
+
+    refreshAll();
+    setInterval(refreshAll, REFRESH_MS);
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "feature_cols": [
+    "pitcher_hit_rate",
+    "platoon_advantage",
+    "lineup_spot",
+    "team_obp",
+    "park_factor",
+    "pitch_type_avg",
+    "pitch_type_matchup_confidence",
+    "pitcher_barrel_allowed",
+    "pitcher_hard_hit_allowed"
+  ],
+  "target_col": "hits",
+  "test_auc": 0.9444,
+  "test_loss": 0.345,
+  "test_rows": 13,
+  "total_rows": 64,
+  "trained_at": "20260601T031800",
+  "file": "hits_prop_model_20260601T031800.pkl"
+}

@@ -1,0 +1,3705 @@
+{
+  "generated_at": "2026-05-31T23:21:40.142520",
+  "count": 389,
+  "risks": [
+    {
+      "name": "Victor Scott II",
+      "team": "???",
+      "pos": "CF",
+      "risk": 25,
+      "level": "MODERATE",
+      "signals": [
+        {
+          "signal": "Barrel rate collapsed",
+          "detail": "7d 30.0% vs season 100.0%",
+          "severity": "high"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nick Fortes",
+      "team": "???",
+      "pos": "C",
+      "risk": 25,
+      "level": "MODERATE",
+      "signals": [
+        {
+          "signal": "Barrel rate collapsed",
+          "detail": "7d 30.0% vs season 90.0%",
+          "severity": "high"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Oneil Cruz",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.9% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Munetaka Murakami",
+      "team": "???",
+      "pos": "1B",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.5% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kyle Schwarber",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.3% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kazuma Okamoto",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.4% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Spencer Torkelson",
+      "team": "???",
+      "pos": "1B",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.2% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Hunter Goodman",
+      "team": "???",
+      "pos": "C",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.8% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Max Muncy",
+      "team": "???",
+      "pos": "3B",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 35.6% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Trevor Story",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.4% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kyle Manzardo",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.4% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Garrett Mitchell",
+      "team": "???",
+      "pos": "CF",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 37.1% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brice Matthews",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.3% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Owen Caissie",
+      "team": "???",
+      "pos": "RF",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 41.2% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Matt Wallner",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 39.3% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Yo\u00e1n Moncada",
+      "team": "???",
+      "pos": "3B",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.6% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brenton Doyle",
+      "team": "???",
+      "pos": "CF",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.8% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kerry Carpenter",
+      "team": "???",
+      "pos": "RF",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.5% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Drew Millas",
+      "team": "???",
+      "pos": "C",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "Low exit velocity",
+          "detail": "Season avgEV 81.4 mph (<82 threshold)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tristan Gray",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.7% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Davis Schneider",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.8% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "MJ Melendez",
+      "team": "???",
+      "pos": "DH",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.1% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Joey Wiemer",
+      "team": "???",
+      "pos": "RF",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 34.9% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "James Outman",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 39.7% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Christopher Morel",
+      "team": "???",
+      "pos": "1B",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 38.8% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Joey Bart",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 33.9% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "A.J. Ewing",
+      "team": "???",
+      "pos": "CF",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.4% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Joe Mack",
+      "team": "???",
+      "pos": "C",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.4% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Denzel Clarke",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 40.0% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jarred Kelenic",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 33.9% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jake Rogers",
+      "team": "???",
+      "pos": "C",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 32.2% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Zach Cole",
+      "team": "???",
+      "pos": "?",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 39.6% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Bryce Teodosio",
+      "team": "???",
+      "pos": "LF",
+      "risk": 18,
+      "level": "LOW",
+      "signals": [
+        {
+          "signal": "High strikeout rate",
+          "detail": "K% 35.3% (>32 flags contact issues)",
+          "severity": "low"
+        }
+      ],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "James Wood",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Zach Neto",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nico Hoerner",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Alex Bregman",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Gunnar Henderson",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Taylor Ward",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jos\u00e9 Ram\u00edrez",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Mike Trout",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nick Kurtz",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Matt Olson",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Julio Rodr\u00edguez",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Michael Busch",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Yordan Alvarez",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Daylen Lile",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Aaron Judge",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Iv\u00e1n Herrera",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ozzie Albies",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Elly De La Cruz",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Bobby Witt Jr.",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "JJ Wetherholt",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Bo Bichette",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Pete Alonso",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Trea Turner",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Bryan Reynolds",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Shohei Ohtani",
+      "team": "???",
+      "pos": "TWP",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kevin McGonigle",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Sal Stewart",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Xavier Edwards",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Randy Arozarena",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "CJ Abrams",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ian Happ",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Miguel Vargas",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Maikel Garcia",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brandon Nimmo",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Riley Greene",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Austin Riley",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Cody Bellinger",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jo Adell",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Pete Crow-Armstrong",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jakob Marsee",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Willy Adames",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Steven Kwan",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Otto Lopez",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Wilyer Abreu",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Shea Langeliers",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Christian Walker",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Bryce Harper",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Colson Montgomery",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Junior Caminero",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Chase Meidroth",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Alec Burleson",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Vladimir Guerrero Jr.",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Freddie Freeman",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Fernando Tatis Jr.",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Rafael Devers",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Josh Naylor",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Matt Chapman",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jonathan Aranda",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kyle Tucker",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luis Arraez",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Andy Pages",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brice Turang",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ketel Marte",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jordan Walker",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tyler Soderstrom",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Vinnie Pasquantino",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Cole Young",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ernie Clement",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brandon Lowe",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Willson Contreras",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Chandler Simpson",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Salvador Perez",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jorge Soler",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Corbin Carroll",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jarren Duran",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "William Contreras",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Marcus Semien",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Manny Machado",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Geraldo Perdomo",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Byron Buxton",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jake Burger",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jazz Chisholm Jr.",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Chase DeLauter",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Matt McLain",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Mauricio Dub\u00f3n",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Yandy D\u00edaz",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Josh Bell",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "TJ Rumfield",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jackson Merrill",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Adolis Garc\u00eda",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Drake Baldwin",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ben Rice",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Daulton Varsho",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Dansby Swanson",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Cam Smith",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Isaac Paredes",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Xander Bogaerts",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luke Keaschall",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Josh Jung",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Spencer Steer",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Trent Grisham",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Alec Bohm",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Dillon Dingler",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nolan Schanuel",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brooks Lee",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brayan Rocchio",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Liam Hicks",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "J.P. Crawford",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Teoscar Hern\u00e1ndez",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Masyn Winn",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ezequiel Tovar",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nick Gonzales",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Carson Benge",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ceddanne Rafaela",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Michael Harris II",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nolan Gorman",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Konnor Griffin",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ildemaro Vargas",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Andr\u00e9s Gim\u00e9nez",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ram\u00f3n Laureano",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Casey Schmitt",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Evan Carter",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Angel Mart\u00ednez",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nolan Arenado",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jacob Young",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brandon Marsh",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Spencer Horwitz",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ronald Acu\u00f1a Jr.",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jung Hoo Lee",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jeff McNeil",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nasim Nu\u00f1ez",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Marcell Ozuna",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Sal Frelick",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Bryson Stott",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Connor Norby",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brett Baty",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Troy Johnston",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Carter Jensen",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jose Altuve",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Seiya Suzuki",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Cedric Mullins",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jac Caglianone",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Corey Seager",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jake Bauers",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ryan O'Hearn",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Cal Raleigh",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kyle Karros",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Mark Vientos",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Isaac Collins",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Will Smith",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brady House",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jes\u00fas S\u00e1nchez",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Heliot Ramos",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Justin Crawford",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Austin Martin",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luis Garc\u00eda Jr.",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Andrew Benintendi",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "TJ Friedl",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jeremiah Jackson",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Gavin Sheets",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kody Clemens",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jacob Wilson",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Caleb Durbin",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Miguel Andujar",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ezequiel Duran",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Juan Soto",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Willi Castro",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Colt Keith",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luis Rengifo",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "George Springer",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Samuel Basallo",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Daniel Schneemann",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Mickey Moniak",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Adley Rutschman",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jos\u00e9 Caballero",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Marcelo Mayer",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brent Rooker",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Oswald Peraza",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Leody Taveras",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Matt Vierling",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Lawrence Butler",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Trevor Larnach",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Joc Pederson",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tyler Stephenson",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Mike Yastrzemski",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nathan Church",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Rhys Hoskins",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jose Fernandez",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ryan McMahon",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tristan Peters",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Victor Caratini",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luke Raley",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Austin Wells",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Carlos Cortes",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kyle Isbel",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Carson Kelly",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Edouard Julien",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Coby Mayo",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Sam Antonacci",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ryan Jeffers",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Taylor Walls",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Curtis Mead",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "David Hamilton",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jake McCarthy",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Gleyber Torres",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Mois\u00e9s Ballesteros",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Carlos Correa",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kyle Stowers",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Wenceel P\u00e9rez",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tyler Freeman",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Zack Gelof",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Josh Lowe",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "J.T. Realmuto",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Joey Ortiz",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Blaze Alexander",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nathaniel Lowe",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Hyeseong Kim",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Roman Anthony",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Danny Jansen",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Dominic Canzone",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Edgar Quero",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Agust\u00edn Ram\u00edrez",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ke'Bryan Hayes",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Francisco Alvarez",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ben Williamson",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Vaughn Grissom",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Henry Davis",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Logan O'Hoppe",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Javier Sanoja",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Pedro Pag\u00e9s",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jonny DeLuca",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Adrian Del Castillo",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Dominic Smith",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Gabriel Moreno",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Leo Rivas",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Royce Lewis",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jorbit Vivas",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nick Castellanos",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Dylan Beavers",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Christian V\u00e1zquez",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Richie Palacios",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Carlos Narv\u00e1ez",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Eugenio Su\u00e1rez",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Masataka Yoshida",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Lane Thomas",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Lenyn Sosa",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Colton Cowser",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Zach McKinstry",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Patrick Bailey",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "JJ Bleday",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Alex Freeland",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jake Cronenworth",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Michael Massey",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Paul Goldschmidt",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Darell Hernaiz",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Drew Gilbert",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Travis Bazzana",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Keibert Ruiz",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jos\u00e9 Tena",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Gary S\u00e1nchez",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tyler O'Neill",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brandon Valenzuela",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Josh Smith",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luisangel Acu\u00f1a",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jake Mangum",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Freddy Fermin",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Harrison Bader",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Yainer Diaz",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Heriberto Hern\u00e1ndez",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Francisco Lindor",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tyrone Taylor",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Matt Shaw",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Lourdes Gurriel Jr.",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Christian Yelich",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brendan Donovan",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Alek Thomas",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ty France",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luis Robert Jr.",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Amed Rosario",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Mookie Betts",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jorge Barrosa",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Giancarlo Stanton",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brandon Lockridge",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Miguel Amaya",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Will Benson",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Kyle Higashioka",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Dane Myers",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luis Torrens",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Andruw Monasterio",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Myles Straw",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Edmundo Sosa",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Miguel Rojas",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Dalton Rushing",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jackson Chourio",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Graham Pauley",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Alejandro Osuna",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Bo Naylor",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jeremy Pe\u00f1a",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jake Fraley",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "David Fry",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jordan Beck",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Michael Conforto",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nick Yorke",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Mitch Garver",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Rob Refsnyder",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Yohendrick Pi\u00f1ango",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Adam Frazier",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Wyatt Langford",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Brett Sullivan",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Andrew McCutchen",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Austin Hedges",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ryan Vilade",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Javier B\u00e1ez",
+      "team": "???",
+      "pos": "SS",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tyler Heineman",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Hao-Yu Lee",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Hunter Feduccia",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Braden Shewmake",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jared Triolo",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jonah Heim",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Thomas Saggese",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Eli White",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jahmai Jones",
+      "team": "???",
+      "pos": "DH",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jorge Mateo",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Derek Hill",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nick Loftin",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Blake Perkins",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Everson Pereira",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Randal Grichuk",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ryan Waldschmidt",
+      "team": "???",
+      "pos": "CF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jos\u00e9 Ferm\u00edn",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Nathan Lukes",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Isiah Kiner-Falefa",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ram\u00f3n Ur\u00edas",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jake Meyers",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Tim Tawa",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Connor Wong",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Joey Loperfido",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Drew Romo",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Rafael March\u00e1n",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Alex Call",
+      "team": "???",
+      "pos": "LF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "James McCann",
+      "team": "???",
+      "pos": "C",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jorge Polanco",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Andrew Vaughn",
+      "team": "???",
+      "pos": "1B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "J.C. Escarra",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Justin Foscue",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Starling Marte",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Luis Campusano",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Jonathan India",
+      "team": "???",
+      "pos": "2B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Blake Dunn",
+      "team": "???",
+      "pos": "RF",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Juan Brito",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Daniel Susac",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Bryce Eldridge",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Leo Jim\u00e9nez",
+      "team": "???",
+      "pos": "3B",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Dustin Harris",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Henry Bolte",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    },
+    {
+      "name": "Ryan Kreidler",
+      "team": "???",
+      "pos": "?",
+      "risk": 10,
+      "level": "LOW",
+      "signals": [],
+      "note": "Injury risk is inferred from recent statistical decline \u2014 not injury reports."
+    }
+  ]
+}

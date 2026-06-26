@@ -1,0 +1,2 @@
+# Weekly unattended refresh + retraining every Monday at 5:15 AM local time.
+15 5 * * 1 cd "/Users/arya/Desktop/DIAMOND SAVANT" && /usr/bin/python3 run_all.py >> "/Users/arya/Desktop/DIAMOND SAVANT/storage/logs/run_all_cron.log" 2>&1

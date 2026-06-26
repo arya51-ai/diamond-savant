@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "season": 2026,
+    "source": "FanGraphs park factors (HR index, 1.0 = MLB average)",
+    "updated": "2026-05-31",
+    "note": "Update each season from https://www.fangraphs.com/guts.aspx?type=pf"
+  },
+  "factors": {
+    "COL": 1.35, "CIN": 1.18, "TEX": 1.15, "PHI": 1.12, "BAL": 1.11,
+    "NYY": 1.10, "BOS": 1.09, "HOU": 1.08, "MIL": 1.07, "CHC": 1.06,
+    "ATL": 1.05, "TOR": 1.04, "CLE": 1.03, "DET": 1.02, "MIN": 1.01,
+    "STL": 1.00, "LAA": 1.00, "WSH": 0.99, "KC":  0.98, "NYM": 0.97,
+    "ARI": 0.96, "SEA": 0.95, "OAK": 0.94, "SDP": 0.93, "MIA": 0.93,
+    "LAD": 0.92, "PIT": 0.91, "TB":  0.90, "CHW": 0.89, "SFG": 0.88,
+    "SD": 0.93, "SF": 0.88, "CWS": 0.89, "ATH": 0.94, "WSN": 0.99
+  }
+}

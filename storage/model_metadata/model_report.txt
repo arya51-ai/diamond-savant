@@ -1,0 +1,34 @@
+======================================================================
+Diamond Savant — Model Validation Report
+Generated: 2026-04-04 08:26 UTC
+======================================================================
+
+  ml_model                   AUC=0.5035  LogLoss=0.691   n_test=1783   features=35   trained=20260404T082125  ⚠️  WEAK — barely above chance
+    Top features: home_team_strength, away_team_strength, home_starter_strength, away_starter_strength, home_pitcher_contact_quality, away_pitcher_contact_quality, home_lineup_strength, away_lineup_strength, home_pitch_matchup, away_pitch_matchup
+
+  no_hr_model                AUC=0.5353  LogLoss=0.3651  n_test=1783   features=28   trained=20260404T082632
+    Top features: home_pitcher_barrel_allowed, away_pitcher_hard_hit_allowed, home_pitcher_hard_hit_allowed, away_pitcher_whiff_rate_allowed, away_pitch_type_xwoba, home_pitch_type_xwoba, away_pitch_matchup, away_pitcher_kpct, home_team_hr_allowed_per_pa, home_pitcher_recent_hr9
+
+  hr_prop_model              AUC=1.0     LogLoss=0.0098  n_test=42     features=2    trained=20260404T062300  ⚠️  HIGH AUC (n_test too small to trust)
+    Top features: score, prob
+
+  hits_prop_model            AUC=0.9444  LogLoss=0.345   n_test=13     features=9    trained=20260404T081935  ⚠️  HIGH AUC (n_test too small to trust)
+    Top features: pitcher_hit_rate, platoon_advantage, lineup_spot, team_obp, park_factor, pitch_type_avg, pitch_type_matchup_confidence, pitcher_barrel_allowed, pitcher_hard_hit_allowed
+
+  rbi_prop_model            — no metadata found
+  k_prop_model               AUC=0.0     LogLoss=N/A     n_test=N/A    features=8    trained=20260404T062330  ⚠️  WEAK (n_test too small to trust)
+    Top features: score, projected_strikeouts, k9, k_pct, pitcher_sc_barrel_pct, pitcher_sc_ev95_pct, lineup_sc_barrel_pct, lineup_sc_ev95_pct
+
+  nrfi_model                 AUC=0.5294  LogLoss=0.3668  n_test=1783   features=22   trained=20260404T082031
+    Top features: away_starter_strength, home_starter_strength, away_lineup_power, home_lineup_power, away_lineup_power_rolling, home_lineup_power_rolling, park_factor_hand, weather_boost, wind_speed_out, temperature_f
+
+Umpire backfill coverage: 8910 / 7218 games (123.4%)
+
+Statcast batter coverage:
+  2023: 561 players
+  2024: 548 players
+  2025: 557 players
+Statcast pitcher coverage:
+  2023: 687 pitchers
+  2024: 678 pitchers
+  2025: 694 pitchers

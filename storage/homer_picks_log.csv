@@ -1,0 +1,61 @@
+date,batter,batter_id,pitcher,game,score,result
+2026-05-30,Yordan Alvarez,670541,Brandon Sproat,MIL@HOU,100,pending
+2026-05-30,Bryce Harper,547180,Roki Sasaki,PHI@LAD,100,pending
+2026-05-30,James Wood,695578,Michael King,SD@WSH,99,pending
+2026-05-30,Juan Soto,665742,Tyler Phillips,MIA@NYM,99,pending
+2026-05-30,Michael Harris II,671739,Brady Singer,ATL@CIN,99,pending
+2026-05-30,Drake Baldwin,686948,Brady Singer,ATL@CIN,99,pending
+2026-05-30,Aaron Judge,592450,J.T. Ginn,NYY@OAK,99,pending
+2026-05-30,Bobby Witt Jr.,677951,Kumar Rocker,KC@TEX,98,pending
+2026-05-30,Willson Contreras,575929,Parker Messick,BOS@CLE,98,pending
+2026-05-30,Ben Rice,700250,J.T. Ginn,NYY@OAK,98,pending
+2026-05-30,Kyle Schwarber,656941,Roki Sasaki,PHI@LAD,98,pending
+2026-05-30,Nathaniel Lowe,663993,Martín Pérez,ATL@CIN,97,pending
+2026-05-30,Luke Raley,670042,Ryne Nelson,ARI@SEA,97,pending
+2026-05-30,Edmundo Sosa,624641,Roki Sasaki,PHI@LAD,97,pending
+2026-05-30,Dillon Dingler,693307,Anthony Kay,DET@CWS,96,pending
+2026-05-31,Yordan Alvarez,670541,Brandon Sproat,MIL@HOU,100,no
+2026-05-31,Bryce Harper,547180,Roki Sasaki,PHI@LAD,100,no
+2026-05-31,James Wood,695578,Michael King,SD@WSH,99,no
+2026-05-31,Juan Soto,665742,Tyler Phillips,MIA@NYM,99,no
+2026-05-31,Michael Harris II,671739,Brady Singer,ATL@CIN,99,no
+2026-05-31,Drake Baldwin,686948,Brady Singer,ATL@CIN,99,no
+2026-05-31,Aaron Judge,592450,J.T. Ginn,NYY@OAK,99,no
+2026-05-31,Bobby Witt Jr.,677951,Kumar Rocker,KC@TEX,98,no
+2026-05-31,Willson Contreras,575929,Parker Messick,BOS@CLE,98,no
+2026-05-31,Ben Rice,700250,J.T. Ginn,NYY@OAK,98,no
+2026-05-31,Kyle Schwarber,656941,Roki Sasaki,PHI@LAD,98,no
+2026-05-31,Nathaniel Lowe,663993,Martín Pérez,ATL@CIN,97,no
+2026-05-31,Luke Raley,670042,Ryne Nelson,ARI@SEA,97,no
+2026-05-31,Edmundo Sosa,624641,Roki Sasaki,PHI@LAD,97,no
+2026-05-31,Dillon Dingler,693307,Anthony Kay,DET@CWS,96,no
+2026-05-31,James Wood,695578,Sandy Alcantara,MIA@WSH,99,no
+2026-05-31,Bobby Witt Jr.,677951,Chase Burns,KC@CIN,99,no
+2026-05-31,Juan Soto,665742,Emerson Hancock,NYM@SEA,98,no
+2026-05-31,Luke Raley,670042,Austin Warren,NYM@SEA,98,no
+2026-05-31,Dillon Dingler,693307,Griffin Jax,DET@TB,97,no
+2026-05-31,Nathaniel Lowe,663993,Luinder Avila,KC@CIN,97,no
+2026-05-31,Casey Schmitt,669477,Shane Drohan,SF@MIL,97,no
+2026-05-31,Mike Trout,545361,Kyle Freeland,COL@LAA,97,no
+2026-05-31,Justin Foscue,679822,Michael McGreevy,TEX@STL,95,no
+2026-05-31,Shohei Ohtani,660271,Eduardo Rodriguez,LAD@ARI,95,no
+2026-05-31,Ketel Marte,606466,Emmet Sheehan,LAD@ARI,95,no
+2026-05-31,Spencer Steer,668715,Luinder Avila,KC@CIN,94,no
+2026-05-31,Jarred Kelenic,672284,Joe Ryan,CWS@MIN,94,no
+2026-05-31,Sal Stewart,701398,Luinder Avila,KC@CIN,93,no
+2026-05-31,Munetaka Murakami,808959,Joe Ryan,CWS@MIN,93,no
+2026-06-02,Bryce Harper,547180,Randy Vásquez,SD@PHI,100,pending
+2026-06-02,Yordan Alvarez,670541,Bubba Chandler,PIT@HOU,100,pending
+2026-06-02,James Wood,695578,Lake Bachar,MIA@WSH,99,pending
+2026-06-02,Aaron Judge,592450,Joey Cantillo,CLE@NYY,99,pending
+2026-06-02,Bobby Witt Jr.,677951,Andrew Abbott,KC@CIN,99,pending
+2026-06-02,Michael Harris II,671739,Kevin Gausman,TOR@ATL,99,pending
+2026-06-02,Edmundo Sosa,624641,Randy Vásquez,SD@PHI,98,pending
+2026-06-02,Willson Contreras,575929,Shane Baz,BAL@BOS,98,pending
+2026-06-02,Randal Grichuk,545341,Joey Cantillo,CLE@NYY,98,pending
+2026-06-02,Ben Rice,700250,Joey Cantillo,CLE@NYY,98,pending
+2026-06-02,Drake Baldwin,686948,Kevin Gausman,TOR@ATL,98,pending
+2026-06-02,Mike Trout,545361,Tomoyuki Sugano,COL@LAA,98,pending
+2026-06-02,Kyle Schwarber,656941,Randy Vásquez,SD@PHI,97,pending
+2026-06-02,Juan Soto,665742,Logan Gilbert,NYM@SEA,97,pending
+2026-06-02,Dillon Dingler,693307,Steven Matz,DET@TB,96,pending

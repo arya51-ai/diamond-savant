@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-05-31T23:21:40.324194",
+  "n_sims": 2000,
+  "games": [
+    {
+      "game_pk": 822974,
+      "home_team": "TB",
+      "away_team": "DET",
+      "home_sp": "Griffin Jax",
+      "away_sp": "Ty Madden",
+      "home_win_pct": 0.336,
+      "away_win_pct": 0.664,
+      "home_implied_ml": 198,
+      "away_implied_ml": -198,
+      "runs": {
+        "total_avg": 6.0,
+        "total_p10": 3,
+        "total_p50": 6,
+        "total_p90": 9,
+        "home_avg": 2.5,
+        "away_avg": 3.5
+      },
+      "n_sims": 2000
+    },
+    {
+      "game_pk": 822730,
+      "home_team": "WSH",
+      "away_team": "MIA",
+      "home_sp": "Cade Cavalli",
+      "away_sp": "Sandy Alcantara",
+      "home_win_pct": 0.552,
+      "away_win_pct": 0.448,
+      "home_implied_ml": -123,
+      "away_implied_ml": 123,
+      "runs": {
+        "total_avg": 7.8,
+        "total_p10": 4,
+        "total_p50": 7,
+        "total_p90": 11,
+        "home_avg": 4.1,
+        "away_avg": 3.7
+      },
+      "n_sims": 2000
+    },
+    {
+      "game_pk": 824510,
+      "home_team": "CIN",
+      "away_team": "KC",
+      "home_sp": "Chase Burns",
+      "away_sp": "Luinder Avila",
+      "home_win_pct": 0.839,
+      "away_win_pct": 0.161,
+      "home_implied_ml": -519,
+      "away_implied_ml": 519,
+      "runs": {
+        "total_avg": 8.0,
+        "total_p10": 5,
+        "total_p50": 8,
+        "total_p90": 12,
+        "home_avg": 5.4,
+        "away_avg": 2.6
+      },
+      "n_sims": 2000
+    },
+    {
+      "game_pk": 823702,
+      "home_team": "MIN",
+      "away_team": "CWS",
+      "home_sp": "Joe Ryan",
+      "away_sp": "",
+      "home_win_pct": 0.776,
+      "away_win_pct": 0.224,
+      "home_implied_ml": -347,
+      "away_implied_ml": 347,
+      "runs": {
+        "total_avg": 6.7,
+        "total_p10": 3,
+        "total_p50": 7,
+        "total_p90": 10,
+        "home_avg": 4.2,
+        "away_avg": 2.5
+      },
+      "n_sims": 2000
+    },
+    {
+      "game_pk": 823781,
+      "home_team": "MIL",
+      "away_team": "SF",
+      "home_sp": "Shane Drohan",
+      "away_sp": "Landen Roupp",
+      "home_win_pct": 0.686,
+      "away_win_pct": 0.314,
+      "home_implied_ml": -218,
+      "away_implied_ml": 218,
+      "runs": {
+        "total_avg": 5.7,
+        "total_p10": 3,
+        "total_p50": 5,
+        "total_p90": 9,
+        "home_avg": 3.4,
+        "away_avg": 2.2
+      },
+      "n_sims": 2000
+    },
+    {
+      "game_pk": 823050,
+      "home_team": "STL",
+      "away_team": "TEX",
+      "home_sp": "Michael McGreevy",
+      "away_sp": "Jacob deGrom",
+      "home_win_pct": 0.53,
+      "away_win_pct": 0.47,
+      "home_implied_ml": -112,
+      "away_implied_ml": 112,
+      "runs": {
+        "total_avg": 8.2,
+        "total_p10": 5,
+        "total_p50": 8,
+        "total_p90": 12,
+        "home_avg": 4.2,
+        "away_avg": 4.0
+      },
+      "n_sims": 2000
+    },
+    {
+      "game_pk": 824027,
+      "home_team": "LAA",
+      "away_team": "COL",
+      "home_sp": "Jos\u00e9 Soriano",
+      "away_sp": "Kyle Freeland",
+      "home_win_pct": 0.947,
+      "away_win_pct": 0.053,
+      "home_implied_ml": -1769,
+      "away_implied_ml": 1769,
+      "runs": {
+        "total_avg": 10.3,
+        "total_p10": 6,
+        "total_p50": 10,
+        "total_p90": 14,
+        "home_avg": 7.7,
+        "away_avg": 2.6
+      },
+      "n_sims": 2000
+    },
+    {
+      "game_pk": 825078,
+      "home_team": "ARI",
+      "away_team": "LAD",
+      "home_sp": "Eduardo Rodriguez",
+      "away_sp": "Emmet Sheehan",
+      "home_win_pct": 0.63,
+      "away_win_pct": 0.37,
+      "home_implied_ml": -170,
+      "away_implied_ml": 170,
+      "runs": {
+        "total_avg": 7.1,
+        "total_p10": 4,
+        "total_p50": 7,
+        "total_p90": 11,
+        "home_avg": 4.0,
+        "away_avg": 3.0
+      },
+      "n_sims": 2000
+    },
+    {
+      "game_pk": 823131,
+      "home_team": "SEA",
+      "away_team": "NYM",
+      "home_sp": "Emerson Hancock",
+      "away_sp": "Austin Warren",
+      "home_win_pct": 0.322,
+      "away_win_pct": 0.678,
+      "home_implied_ml": 211,
+      "away_implied_ml": -211,
+      "runs": {
+        "total_avg": 5.5,
+        "total_p10": 3,
+        "total_p50": 5,
+        "total_p90": 9,
+        "home_avg": 2.2,
+        "away_avg": 3.2
+      },
+      "n_sims": 2000
+    }
+  ]
+}

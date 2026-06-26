@@ -1,0 +1,5227 @@
+{
+  "timestamp": "2026-04-04T03:25:02Z",
+  "books": [
+    {
+      "book": "draftkings",
+      "props": [
+        {
+          "player": "Alek Thomas",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 770
+        },
+        {
+          "player": "Carlos Santana",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 620
+        },
+        {
+          "player": "Corbin Carroll",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 457
+        },
+        {
+          "player": "Gabriel Moreno",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Geraldo Perdomo",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 810
+        },
+        {
+          "player": "James Mccann",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Jordan Lawlar",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 940
+        },
+        {
+          "player": "Jose Fernandez",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 910
+        },
+        {
+          "player": "Ketel Marte",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Nolan Arenado",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Tim Tawa",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1900
+        },
+        {
+          "player": "Austin Riley",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Drake Baldwin",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Eli White",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 620
+        },
+        {
+          "player": "Jonah Heim",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1700
+        },
+        {
+          "player": "Matt Olson",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Mauricio Dubon",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Michael Harris Ii",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Ozzie Albies",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1600
+        },
+        {
+          "player": "Ronald Acuna Jr",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Adley Rutschman",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 780
+        },
+        {
+          "player": "Blaze Alexander",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 910
+        },
+        {
+          "player": "Coby Mayo",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Colton Cowser",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 650
+        },
+        {
+          "player": "Gunnar Henderson",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 446
+        },
+        {
+          "player": "Pete Alonso",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 387
+        },
+        {
+          "player": "Samuel Basallo",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 596
+        },
+        {
+          "player": "Taylor Ward",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 598
+        },
+        {
+          "player": "Tyler Oneill",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Caleb Durbin",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 910
+        },
+        {
+          "player": "Carlos Narvaez",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 720
+        },
+        {
+          "player": "Ceddanne Rafaela",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 880
+        },
+        {
+          "player": "Jarren Duran",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 543
+        },
+        {
+          "player": "Marcelo Mayer",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 840
+        },
+        {
+          "player": "Roman Anthony",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 483
+        },
+        {
+          "player": "Trevor Story",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 482
+        },
+        {
+          "player": "Willson Contreras",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 515
+        },
+        {
+          "player": "Wilyer Abreu",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 421
+        },
+        {
+          "player": "Alex Bregman",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 477
+        },
+        {
+          "player": "Carson Kelly",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 553
+        },
+        {
+          "player": "Dansby Swanson",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Ian Happ",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 411
+        },
+        {
+          "player": "Mike Busch",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 330
+        },
+        {
+          "player": "Moises Ballesteros",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 567
+        },
+        {
+          "player": "Nico Hoerner",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 920
+        },
+        {
+          "player": "Pete Crowarmstrong",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 420
+        },
+        {
+          "player": "Angel Martinez",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 610
+        },
+        {
+          "player": "Austin Hedges",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 640
+        },
+        {
+          "player": "Brayan Rocchio",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 910
+        },
+        {
+          "player": "Cj Kayfus",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 523
+        },
+        {
+          "player": "David Fry",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 370
+        },
+        {
+          "player": "Gabriel Arias",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 533
+        },
+        {
+          "player": "Jose Ramirez",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 368
+        },
+        {
+          "player": "Steven Kwan",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Andrew Benintendi",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 504
+        },
+        {
+          "player": "Austin Hays",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 504
+        },
+        {
+          "player": "Chase Meidroth",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Colson Montgomery",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 398
+        },
+        {
+          "player": "Edgar Quero",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 730
+        },
+        {
+          "player": "Everson Pereira",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 573
+        },
+        {
+          "player": "Luisangel Acuna",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Miguel Vargas",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 446
+        },
+        {
+          "player": "Colt Keith",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 690
+        },
+        {
+          "player": "Gleyber Torres",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 720
+        },
+        {
+          "player": "Jake Rogers",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 670
+        },
+        {
+          "player": "Kerry Carpenter",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 443
+        },
+        {
+          "player": "Parker Meadows",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 840
+        },
+        {
+          "player": "Riley Greene",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 471
+        },
+        {
+          "player": "Spencer Torkelson",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 486
+        },
+        {
+          "player": "Zach Mckinstry",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 740
+        },
+        {
+          "player": "Brice Matthews",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Cam Smith",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "Carlos Correa",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Christian Walker",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Isaac Paredes",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 369
+        },
+        {
+          "player": "Jake Meyers",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2800
+        },
+        {
+          "player": "Jeremy Pena",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Jose Altuve",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Yainer Diaz",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1800
+        },
+        {
+          "player": "Yordan Alvarez",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Bobby Witt Jr",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 335
+        },
+        {
+          "player": "Carter Jensen",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 451
+        },
+        {
+          "player": "Isaac Collins",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 970
+        },
+        {
+          "player": "Jac Caglianone",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 508
+        },
+        {
+          "player": "Jonathan India",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 790
+        },
+        {
+          "player": "Kyle Isbel",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1040
+        },
+        {
+          "player": "Maikel Garcia",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 660
+        },
+        {
+          "player": "Nick Loftin",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Salvador Perez",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 358
+        },
+        {
+          "player": "Vinnie Pasquantino",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 416
+        },
+        {
+          "player": "Jo Adell",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Jorge Soler",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Josh Lowe",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Logan Ohoppe",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Mike Trout",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Nolan Schanuel",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Oswald Peraza",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Yoan Moncada",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Zachary Neto",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Alex Freeland",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 610
+        },
+        {
+          "player": "Andy Pages",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 436
+        },
+        {
+          "player": "Freddie Freeman",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 331
+        },
+        {
+          "player": "Kyle Tucker",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 277
+        },
+        {
+          "player": "Max Muncy",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 277
+        },
+        {
+          "player": "Mookie Betts",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 462
+        },
+        {
+          "player": "Shohei Ohtani",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 190
+        },
+        {
+          "player": "Teoscar Hernandez",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 433
+        },
+        {
+          "player": "Will Smith",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 471
+        },
+        {
+          "player": "Agustin Ramirez",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 534
+        },
+        {
+          "player": "Connor Norby",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 610
+        },
+        {
+          "player": "Heriberto Hernandez",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 610
+        },
+        {
+          "player": "Jakob Marsee",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 595
+        },
+        {
+          "player": "Javier Sanoja",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 840
+        },
+        {
+          "player": "Otto Lopez",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Owen Caissie",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Xavier Edwards",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Brandon Lockridge",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 990
+        },
+        {
+          "player": "Brice Turang",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 720
+        },
+        {
+          "player": "Christian Yelich",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 569
+        },
+        {
+          "player": "David Hamilton",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 840
+        },
+        {
+          "player": "Garrett Mitchell",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 780
+        },
+        {
+          "player": "Jake Bauers",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 542
+        },
+        {
+          "player": "Joey Ortiz",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 830
+        },
+        {
+          "player": "Luis Rengifo",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 810
+        },
+        {
+          "player": "Sal Frelick",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1160
+        },
+        {
+          "player": "William Contreras",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 610
+        },
+        {
+          "player": "Austin Martin",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 860
+        },
+        {
+          "player": "Brooks Lee",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 820
+        },
+        {
+          "player": "James Outman",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 780
+        },
+        {
+          "player": "Joshua Bell",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 590
+        },
+        {
+          "player": "Luke Keaschall",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1040
+        },
+        {
+          "player": "Matt Wallner",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 554
+        },
+        {
+          "player": "Royce Lewis",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 490
+        },
+        {
+          "player": "Ryan Jeffers",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 650
+        },
+        {
+          "player": "Victor Caratini",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 670
+        },
+        {
+          "player": "Bo Bichette",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1900
+        },
+        {
+          "player": "Brett Baty",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1900
+        },
+        {
+          "player": "Francisco Alvarez",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 650
+        },
+        {
+          "player": "Francisco Lindor",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Jorge Polanco",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 484
+        },
+        {
+          "player": "Juan Soto",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Luis Robert Jr",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "Marcus Semien",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Mark Vientos",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Aaron Judge",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 239
+        },
+        {
+          "player": "Austin Wells",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 458
+        },
+        {
+          "player": "Benjamin Rice",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 351
+        },
+        {
+          "player": "Cody Bellinger",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Giancarlo Stanton",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 319
+        },
+        {
+          "player": "Jasrado Chisholm",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 420
+        },
+        {
+          "player": "Jose Caballero",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 850
+        },
+        {
+          "player": "Ryan Mcmahon",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 480
+        },
+        {
+          "player": "Trent Grisham",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 391
+        },
+        {
+          "player": "Brent Rooker",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Denzel Clarke",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Jacob Wilson",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Jeff Mcneil",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1800
+        },
+        {
+          "player": "Lawrence Butler",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Nick Kurtz",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Shea Langeliers",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Tyler Soderstrom",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 850
+        },
+        {
+          "player": "Brandon Lowe",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 426
+        },
+        {
+          "player": "Bryan Reynolds",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Henry Davis",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 790
+        },
+        {
+          "player": "Jared Triolo",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Marcell Ozuna",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 499
+        },
+        {
+          "player": "Oneil Cruz",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 315
+        },
+        {
+          "player": "Ryan Ohearn",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Spencer Horwitz",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 820
+        },
+        {
+          "player": "Alec Burleson",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 670
+        },
+        {
+          "player": "Ivan Herrera",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 581
+        },
+        {
+          "player": "Jordan Walker",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 690
+        },
+        {
+          "player": "Nathan Church",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 980
+        },
+        {
+          "player": "Nolan Gorman",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 583
+        },
+        {
+          "player": "Pedro Pages",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 780
+        },
+        {
+          "player": "Thomas Saggese",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Victor Scott Ii",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1120
+        },
+        {
+          "player": "Fernando Tatis Jr",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 529
+        },
+        {
+          "player": "Freddy Fermin",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1180
+        },
+        {
+          "player": "Jackson Merrill",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 830
+        },
+        {
+          "player": "Jake Cronenworth",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1120
+        },
+        {
+          "player": "Manny Machado",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 559
+        },
+        {
+          "player": "Miguel Andujar",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Ramon Laureano",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 840
+        },
+        {
+          "player": "Xander Bogaerts",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 810
+        },
+        {
+          "player": "Brendan Donovan",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Cal Raleigh",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Cole Young",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "Josh Naylor",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Jp Crawford",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1600
+        },
+        {
+          "player": "Julio Rodriguez",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Leonardo Rivas",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 830
+        },
+        {
+          "player": "Randy Arozarena",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 850
+        },
+        {
+          "player": "Rob Refsnyder",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Victor Robles",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Casey Schmitt",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 890
+        },
+        {
+          "player": "Harrison Bader",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Heliot Ramos",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Jerar Encarnacion",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Jung Hoo Lee",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Luis Arraez",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 3000
+        },
+        {
+          "player": "Matt Chapman",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Patrick Bailey",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1700
+        },
+        {
+          "player": "Rafael Devers",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Willy Adames",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Carson Williams",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 780
+        },
+        {
+          "player": "Cedric Mullins",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 578
+        },
+        {
+          "player": "Chandler Simpson",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1640
+        },
+        {
+          "player": "Jake Fraley",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Jonathan Aranda",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 390
+        },
+        {
+          "player": "Junior Caminero",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 381
+        },
+        {
+          "player": "Nick Fortes",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 920
+        },
+        {
+          "player": "Richard Palacios",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 820
+        },
+        {
+          "player": "Yandy Diaz",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 610
+        },
+        {
+          "player": "Addison Barger",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 434
+        },
+        {
+          "player": "Andres Gimenez",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 720
+        },
+        {
+          "player": "Daulton Varsho",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 364
+        },
+        {
+          "player": "Davis Schneider",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 555
+        },
+        {
+          "player": "Ernie Clement",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 640
+        },
+        {
+          "player": "George Springer",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 385
+        },
+        {
+          "player": "Kazuma Okamoto",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 431
+        },
+        {
+          "player": "Tyler Heineman",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 760
+        },
+        {
+          "player": "Vladimir Guerrero Jr",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 423
+        },
+        {
+          "player": "Brady House",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 790
+        },
+        {
+          "player": "Cj Abrams",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 610
+        },
+        {
+          "player": "Daylen Lile",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 610
+        },
+        {
+          "player": "James Wood",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 420
+        },
+        {
+          "player": "Keibert Ruiz",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 890
+        },
+        {
+          "player": "Luis Garcia",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 640
+        },
+        {
+          "player": "Nasim Nunez",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        }
+      ]
+    },
+    {
+      "book": "fanduel",
+      "props": [
+        {
+          "player": "Alek Thomas",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Alek Thomas",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Carlos Santana",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Carlos Santana",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Corbin Carroll",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 35000
+        },
+        {
+          "player": "Corbin Carroll",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 420
+        },
+        {
+          "player": "Gabriel Moreno",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1900
+        },
+        {
+          "player": "Gabriel Moreno",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 830
+        },
+        {
+          "player": "Geraldo Perdomo",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 4000
+        },
+        {
+          "player": "Geraldo Perdomo",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "James Mccann",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Jordan Lawlar",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Jose Fernandez",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Ketel Marte",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1600
+        },
+        {
+          "player": "Ketel Marte",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 350
+        },
+        {
+          "player": "Nolan Arenado",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Nolan Arenado",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Tim Tawa",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Tim Tawa",
+          "team": "ARI",
+          "opponent": "ATL",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Austin Riley",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1800
+        },
+        {
+          "player": "Austin Riley",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 370
+        },
+        {
+          "player": "Drake Baldwin",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1800
+        },
+        {
+          "player": "Drake Baldwin",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Eli White",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "Jonah Heim",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1900
+        },
+        {
+          "player": "Matt Olson",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Matt Olson",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 390
+        },
+        {
+          "player": "Mauricio Dubon",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 3000
+        },
+        {
+          "player": "Mauricio Dubon",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Michael Harris Ii",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1600
+        },
+        {
+          "player": "Michael Harris Ii",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Mike Yastrzemski",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Ozzie Albies",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Ozzie Albies",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Ronald Acuna Jr",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "n2dILWtPU5DRacDOF5WE",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Ronald Acuna Jr",
+          "team": "ATL",
+          "opponent": "ARI",
+          "game_pk": "LJvBrVD0X1kGqLkGFqpa",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 330
+        },
+        {
+          "player": "Adley Rutschman",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Coby Mayo",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Colton Cowser",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Dylan Beavers",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Gunnar Henderson",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 450
+        },
+        {
+          "player": "Jeremiah Jackson",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Pete Alonso",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Samuel Basallo",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Taylor Ward",
+          "team": "BAL",
+          "opponent": "PIT",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Caleb Durbin",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Carlos Narvaez",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Ceddanne Rafaela",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 830
+        },
+        {
+          "player": "Jarren Duran",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Marcelo Mayer",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Roman Anthony",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Trevor Story",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Willson Contreras",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Wilyer Abreu",
+          "team": "BOS",
+          "opponent": "SD",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 370
+        },
+        {
+          "player": "Alex Bregman",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Carson Kelly",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Dansby Swanson",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Ian Happ",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Mike Busch",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 350
+        },
+        {
+          "player": "Moises Ballesteros",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Nico Hoerner",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Pete Crowarmstrong",
+          "team": "CHC",
+          "opponent": "CLE",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 450
+        },
+        {
+          "player": "Elly De La Cruz",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Eugenio Suarez",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 440
+        },
+        {
+          "player": "Kebryan Hayes",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Matt Mclain",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Sal Stewart",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Spencer Steer",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Tj Friedl",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Tyler Stephenson",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Will Benson",
+          "team": "CIN",
+          "opponent": "TEX",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 480
+        },
+        {
+          "player": "Angel Martinez",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Austin Hedges",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Brayan Rocchio",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "Chase Delauter",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "David Fry",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 440
+        },
+        {
+          "player": "Gabriel Arias",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Jose Ramirez",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Kyle Manzardo",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 470
+        },
+        {
+          "player": "Steven Kwan",
+          "team": "CLE",
+          "opponent": "CHC",
+          "game_pk": "OOeZiwz9HsIhZoW9Tfn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "Andrew Benintendi",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Austin Hays",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 480
+        },
+        {
+          "player": "Chase Meidroth",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 830
+        },
+        {
+          "player": "Colson Montgomery",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Edgar Quero",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Luisangel Acuna",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Miguel Vargas",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 480
+        },
+        {
+          "player": "Munetaka Murakami",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Tristan Peters",
+          "team": "CWS",
+          "opponent": "TOR",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Colt Keith",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Dillon Dingler",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Gleyber Torres",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Javier Baez",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 830
+        },
+        {
+          "player": "Kerry Carpenter",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 440
+        },
+        {
+          "player": "Parker Meadows",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Riley Greene",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 440
+        },
+        {
+          "player": "Spencer Torkelson",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 440
+        },
+        {
+          "player": "Wenceel Perez",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Zach Mckinstry",
+          "team": "DET",
+          "opponent": "SC",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "Brice Matthews",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Cam Smith",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2500
+        },
+        {
+          "player": "Cam Smith",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Carlos Correa",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Carlos Correa",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 440
+        },
+        {
+          "player": "Christian Walker",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "Christian Walker",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 340
+        },
+        {
+          "player": "Isaac Paredes",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 430
+        },
+        {
+          "player": "Jake Meyers",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2500
+        },
+        {
+          "player": "Jake Meyers",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Jeremy Pena",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Jeremy Pena",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Joey Loperfido",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Jose Altuve",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1800
+        },
+        {
+          "player": "Jose Altuve",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Yainer Diaz",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1600
+        },
+        {
+          "player": "Yainer Diaz",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Yordan Alvarez",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Yordan Alvarez",
+          "team": "HOU",
+          "opponent": "OA",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 240
+        },
+        {
+          "player": "Bobby Witt Jr",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 550
+        },
+        {
+          "player": "Bobby Witt Jr",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 330
+        },
+        {
+          "player": "Carter Jensen",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 420
+        },
+        {
+          "player": "Carter Jensen",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Isaac Collins",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Isaac Collins",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Jac Caglianone",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Jac Caglianone",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Jonathan India",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Jonathan India",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Kyle Isbel",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Kyle Isbel",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "Maikel Garcia",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Maikel Garcia",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Nick Loftin",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Salvador Perez",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Salvador Perez",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Vinnie Pasquantino",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Vinnie Pasquantino",
+          "team": "KC",
+          "opponent": "MIL",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 470
+        },
+        {
+          "player": "Christian Moore",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Jo Adell",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Jo Adell",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 350
+        },
+        {
+          "player": "Jorge Soler",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "Jorge Soler",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 430
+        },
+        {
+          "player": "Josh Lowe",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Josh Lowe",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Logan Ohoppe",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Logan Ohoppe",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 470
+        },
+        {
+          "player": "Mike Trout",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Mike Trout",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Nolan Schanuel",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2700
+        },
+        {
+          "player": "Nolan Schanuel",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Oswald Peraza",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1800
+        },
+        {
+          "player": "Yoan Moncada",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1700
+        },
+        {
+          "player": "Yoan Moncada",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 390
+        },
+        {
+          "player": "Zachary Neto",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Zachary Neto",
+          "team": "LAA",
+          "opponent": "SEA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 420
+        },
+        {
+          "player": "Alex Freeland",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Andy Pages",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Freddie Freeman",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 320
+        },
+        {
+          "player": "Kyle Tucker",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 340
+        },
+        {
+          "player": "Max Muncy",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 330
+        },
+        {
+          "player": "Mookie Betts",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Shohei Ohtani",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 210
+        },
+        {
+          "player": "Teoscar Hernandez",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 470
+        },
+        {
+          "player": "Will Smith",
+          "team": "LAD",
+          "opponent": "WSH",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 480
+        },
+        {
+          "player": "Agustin Ramirez",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 390
+        },
+        {
+          "player": "Connor Norby",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Griffin Conine",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Heriberto Hernandez",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 450
+        },
+        {
+          "player": "Jakob Marsee",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Javier Sanoja",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "Kyle Stowers",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Liam Hicks",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Otto Lopez",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Owen Caissie",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Xavier Edwards",
+          "team": "MIA",
+          "opponent": "NYY",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Brandon Lockridge",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2700
+        },
+        {
+          "player": "Brandon Lockridge",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Brice Turang",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Brice Turang",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Christian Yelich",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Christian Yelich",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "David Hamilton",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "David Hamilton",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Garrett Mitchell",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Garrett Mitchell",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Gary Sanchez",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Jake Bauers",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Jake Bauers",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Joey Ortiz",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Joey Ortiz",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Luis Rengifo",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Luis Rengifo",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 12500
+        },
+        {
+          "player": "Sal Frelick",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1900
+        },
+        {
+          "player": "Sal Frelick",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "William Contreras",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "QE4Gl8YB6nLWilme2bkS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "William Contreras",
+          "team": "MIL",
+          "opponent": "KC",
+          "game_pk": "Y3AmYTk6bPo68T7rkjxS",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "James Outman",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Joshua Bell",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Kody Clemens",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Luke Keaschall",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "Matt Wallner",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Royce Lewis",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Ryan Jeffers",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Trevor Larnach",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Tristan Gray",
+          "team": "MIN",
+          "opponent": "TB",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Bo Bichette",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Bo Bichette",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Brett Baty",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Brett Baty",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Francisco Alvarez",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Francisco Alvarez",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Francisco Lindor",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Francisco Lindor",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 470
+        },
+        {
+          "player": "Jorge Polanco",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Jorge Polanco",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Juan Soto",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Juan Soto",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 320
+        },
+        {
+          "player": "Luis Robert Jr",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Luis Robert Jr",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Marcus Semien",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Marcus Semien",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Mark Vientos",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Mark Vientos",
+          "team": "NYM",
+          "opponent": "SF",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Aaron Judge",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 190
+        },
+        {
+          "player": "Austin Wells",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Benjamin Rice",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 285
+        },
+        {
+          "player": "Cody Bellinger",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Giancarlo Stanton",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 220
+        },
+        {
+          "player": "Jasrado Chisholm",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 430
+        },
+        {
+          "player": "Jose Caballero",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Ryan Mcmahon",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 470
+        },
+        {
+          "player": "Trent Grisham",
+          "team": "NYY",
+          "opponent": "MIA",
+          "game_pk": "OxnX9zxKq11qelIIa9DN",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Brent Rooker",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Brent Rooker",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 320
+        },
+        {
+          "player": "Denzel Clarke",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1600
+        },
+        {
+          "player": "Denzel Clarke",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Jacob Wilson",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2700
+        },
+        {
+          "player": "Jacob Wilson",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Jeff Mcneil",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2500
+        },
+        {
+          "player": "Jeff Mcneil",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Lawrence Butler",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1600
+        },
+        {
+          "player": "Lawrence Butler",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Nick Kurtz",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 650
+        },
+        {
+          "player": "Nick Kurtz",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 265
+        },
+        {
+          "player": "Shea Langeliers",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Shea Langeliers",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 300
+        },
+        {
+          "player": "Tyler Soderstrom",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "AXc2pVCqw4Z4K2h0Wnll",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Tyler Soderstrom",
+          "team": "OA",
+          "opponent": "HOU",
+          "game_pk": "wauGsjVPTydAc1r3ilAR",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 390
+        },
+        {
+          "player": "Brandon Lowe",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 430
+        },
+        {
+          "player": "Bryan Reynolds",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Henry Davis",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Jared Triolo",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Marcell Ozuna",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Oneil Cruz",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 330
+        },
+        {
+          "player": "Ryan Ohearn",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Spencer Horwitz",
+          "team": "PIT",
+          "opponent": "BAL",
+          "game_pk": "O9X1NExcka5MiqsCeexm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 830
+        },
+        {
+          "player": "Alec Burleson",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Ivan Herrera",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Jordan Walker",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Lars Nootbaar",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Masyn Winn",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Nathan Church",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Nolan Gorman",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Pedro Pages",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Victor Scott Ii",
+          "team": "SC",
+          "opponent": "DET",
+          "game_pk": "DSZ1DEamA5xw8idvUcn7",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "Fernando Tatis Jr",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Freddy Fermin",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Gavin Sheets",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Jackson Merrill",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Jake Cronenworth",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Manny Machado",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Miguel Andujar",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Ramon Laureano",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Xander Bogaerts",
+          "team": "SD",
+          "opponent": "BOS",
+          "game_pk": "swLBYugwxrO3Gm1pxRyb",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Brendan Donovan",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1900
+        },
+        {
+          "player": "Brendan Donovan",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Cal Raleigh",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Cal Raleigh",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 215
+        },
+        {
+          "player": "Cole Young",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2500
+        },
+        {
+          "player": "Cole Young",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Dominic Canzone",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Josh Naylor",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1200
+        },
+        {
+          "player": "Josh Naylor",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 440
+        },
+        {
+          "player": "Jp Crawford",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1700
+        },
+        {
+          "player": "Jp Crawford",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Julio Rodriguez",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Julio Rodriguez",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 390
+        },
+        {
+          "player": "Leonardo Rivas",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Luke Raley",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Randy Arozarena",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Randy Arozarena",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "vh79AptiRuFXFYCPLIgK",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 450
+        },
+        {
+          "player": "Rob Refsnyder",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2700
+        },
+        {
+          "player": "Victor Robles",
+          "team": "SEA",
+          "opponent": "LAA",
+          "game_pk": "N9bf2p6It2iZI6PwjDOm",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 3300
+        },
+        {
+          "player": "Casey Schmitt",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Casey Schmitt",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Harrison Bader",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Harrison Bader",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Heliot Ramos",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2000
+        },
+        {
+          "player": "Heliot Ramos",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 700
+        },
+        {
+          "player": "Jerar Encarnacion",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1900
+        },
+        {
+          "player": "Jung Hoo Lee",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 3000
+        },
+        {
+          "player": "Jung Hoo Lee",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Luis Arraez",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 4000
+        },
+        {
+          "player": "Luis Arraez",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1400
+        },
+        {
+          "player": "Matt Chapman",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1300
+        },
+        {
+          "player": "Matt Chapman",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 540
+        },
+        {
+          "player": "Patrick Bailey",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 2200
+        },
+        {
+          "player": "Patrick Bailey",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Rafael Devers",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 950
+        },
+        {
+          "player": "Rafael Devers",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 470
+        },
+        {
+          "player": "Willy Adames",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "8PuXCAc1aZGGsf35xIop",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "Willy Adames",
+          "team": "SF",
+          "opponent": "NYM",
+          "game_pk": "HNlU3SbQJIYZWQiVCxIQ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Ben Williamson",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1100
+        },
+        {
+          "player": "Carson Williams",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Cedric Mullins",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 560
+        },
+        {
+          "player": "Chandler Simpson",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1700
+        },
+        {
+          "player": "Jake Fraley",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Jonathan Aranda",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Junior Caminero",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 360
+        },
+        {
+          "player": "Nick Fortes",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Yandy Diaz",
+          "team": "TB",
+          "opponent": "MIN",
+          "game_pk": "3MLysVA8qLakzMl3OMou",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Brandon Nimmo",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 460
+        },
+        {
+          "player": "Corey Seager",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 330
+        },
+        {
+          "player": "Danny Jansen",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Evan Carter",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 870
+        },
+        {
+          "player": "Jacob Burger",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Joc Pederson",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 400
+        },
+        {
+          "player": "Josh Jung",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Josh Smith",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        },
+        {
+          "player": "Wyatt Langford",
+          "team": "TEX",
+          "opponent": "CIN",
+          "game_pk": "CknB3hQ1fM0sxJIMNjQZ",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 500
+        },
+        {
+          "player": "Andres Gimenez",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 750
+        },
+        {
+          "player": "Daulton Varsho",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 430
+        },
+        {
+          "player": "Davis Schneider",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 480
+        },
+        {
+          "player": "Ernie Clement",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "George Springer",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 370
+        },
+        {
+          "player": "Kazuma Okamoto",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 520
+        },
+        {
+          "player": "Myles Straw",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1000
+        },
+        {
+          "player": "Tyler Heineman",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Vladimir Guerrero Jr",
+          "team": "TOR",
+          "opponent": "CWS",
+          "game_pk": "2wy9MDdcydvnJfJzUvEY",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 390
+        },
+        {
+          "player": "Abimelec Ortiz",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 10000
+        },
+        {
+          "player": "Brady House",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 800
+        },
+        {
+          "player": "Cj Abrams",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Daylen Lile",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 680
+        },
+        {
+          "player": "Dylan Crews",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 600
+        },
+        {
+          "player": "Jacob Young",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1500
+        },
+        {
+          "player": "James Wood",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 430
+        },
+        {
+          "player": "Keibert Ruiz",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 900
+        },
+        {
+          "player": "Luis Garcia",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 630
+        },
+        {
+          "player": "Nasim Nunez",
+          "team": "WSH",
+          "opponent": "LAD",
+          "game_pk": "KKWr7ToWCUdVCb8JBiAV",
+          "prop_type": "player_home_run_over",
+          "line": 0.5,
+          "odds": 1060
+        }
+      ]
+    }
+  ],
+  "source": "sportsgameodds"
+}

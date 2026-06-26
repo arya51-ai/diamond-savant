@@ -1,0 +1,33 @@
+Diamond Savant Live Dashboard Setup
+
+1. Open Terminal and go to the project folder:
+cd "/Users/arya/Desktop/DIAMOND SAVANT"
+
+2. Start the FastAPI server:
+uvicorn ds_server:app --reload --port 8000
+
+3. Open the new live dashboard in your browser:
+http://localhost:8000/dashboard
+
+Optional daily engine commands:
+
+Run the main betting engine once:
+python3 make_predictions.py
+
+Run the HR odds updater once:
+python3 hr_odds_updater.py --once
+
+Run the HR odds updater continuously:
+python3 hr_odds_updater.py
+
+Optional HR fallback sources in .env:
+DK_HR_SOURCE_URL=your_draftkings_source_url
+FD_HR_SOURCE_URL=your_fanduel_source_url
+
+Useful pages:
+
+Legacy dashboard:
+http://localhost:8000/
+
+New live dashboard:
+http://localhost:8000/dashboard

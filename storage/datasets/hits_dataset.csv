@@ -1,0 +1,65 @@
+prediction_date,title,score,prob,pitcher_hit_rate,platoon_advantage,pitch_matchup,lineup_spot,team_obp,park_factor,calibrated_prob,raw_model_prob,pitch_type_avg,pitch_type_matchup_confidence,pitcher_barrel_allowed,pitcher_hard_hit_allowed,model_source,model_only,reasoning,hits
+2026-03-25,Aaron Judge Over 0.5 Hits,65.0,0.65,24.0,True,FF,4,0.304,100.0,0.65,0.65,0.18,0.62,11.799999999999999,41.199999999999996,heuristic,True,Hard-hit profile is elevated,1
+2026-03-25,Cody Bellinger Over 0.5 Hits,65.0,0.65,24.0,True,FF,5,0.304,100.0,0.65,0.65,0.36,0.62,11.799999999999999,41.199999999999996,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-25,Giancarlo Stanton Over 0.5 Hits,65.0,0.65,24.0,True,FF,2,0.304,100.0,0.65,0.65,0.36,0.62,11.799999999999999,41.199999999999996,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-25,Rafael Devers Over 0.5 Hits,57.0,0.5697,24.0,True,FF,3,0.212,100.0,0.5697,0.5696766666666666,0.26,0.62,0.0,41.199999999999996,heuristic,True,Hard-hit profile is elevated,0
+2026-03-25,Luis Arraez Over 0.5 Hits,52.0,0.5179,24.0,True,FF,2,0.212,100.0,0.5179,0.5179128571428571,0.283,0.62,0.0,41.199999999999996,heuristic,True,Hitting .283 vs Four-Seam Fastball,0
+2026-03-25,Matt Chapman Over 0.5 Hits,52.0,0.5162,24.0,True,FF,4,0.212,100.0,0.5162,0.5162061904761904,0.18,0.62,0.0,41.199999999999996,heuristic,True,Model sees a blended edge from matchup context.,0
+2026-03-25,Trent Grisham Over 0.5 Hits,65.0,0.65,24.0,True,FF,3,0.304,100.0,0.65,0.65,0.232,0.62,11.799999999999999,41.199999999999996,heuristic,True,Hard-hit profile is elevated,1
+2026-03-25,Heliot Ramos Over 0.5 Hits,51.0,0.508,24.0,True,FF,1,0.212,100.0,0.508,0.5079642857142856,0.31,0.62,0.0,41.199999999999996,heuristic,True,Hitting .310 vs Four-Seam Fastball,0
+2026-03-26,Mike Trout Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.386,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-26,Nolan Schanuel Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,2,0.386,100.0,0.65,0.65,0.318,0.62,8.0,39.0,heuristic,True,Hitting .318 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-26,Chase DeLauter Over 0.5 Hits,65.0,0.65,24.0,True,FF,1,0.262,100.0,0.65,0.65,0.36,0.62,14.299999999999999,35.699999999999996,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-26,Gleyber Torres Over 0.5 Hits,59.0,0.5857,24.0,True,Four-Seam Fastball,4,0.319,100.0,0.5857,0.5857214285714286,0.232,0.62,8.0,39.0,heuristic,True,Model sees a blended edge from matchup context.,0
+2026-03-26,Steven Kwan Over 0.5 Hits,50.0,0.5035,24.0,True,FF,5,0.262,100.0,0.5035,0.5035230952380952,0.296,0.62,14.299999999999999,35.699999999999996,heuristic,True,Hitting .296 vs Four-Seam Fastball,0
+2026-03-26,Kevin McGonigle Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.319,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-26,Shohei Ohtani Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,4,0.32,100.0,0.65,0.65,0.18,0.62,8.0,39.0,heuristic,True,Hard-hit profile is elevated,1
+2026-03-26,Freddie Freeman Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,5,0.32,100.0,0.65,0.65,0.26,0.62,8.0,39.0,heuristic,True,Hard-hit profile is elevated,1
+2026-03-27,Mike Trout Over 0.5 Hits,65.0,0.65,24.0,True,FF,1,0.386,100.0,0.65,0.65,0.36,0.62,11.1,27.800000000000004,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-27,Nolan Schanuel Over 0.5 Hits,65.0,0.65,24.0,True,FF,2,0.386,100.0,0.65,0.65,0.318,0.62,11.1,27.800000000000004,heuristic,True,Hitting .318 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-27,Chase DeLauter Over 0.5 Hits,65.0,0.65,24.0,True,FF,1,0.262,100.0,0.65,0.65,0.36,0.62,0.0,38.5,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-27,Gleyber Torres Over 0.5 Hits,55.0,0.5491,24.0,True,FF,4,0.319,100.0,0.5491,0.5490614285714286,0.232,0.62,11.1,11.1,heuristic,True,Model sees a blended edge from matchup context.,0
+2026-03-27,Steven Kwan Over 0.5 Hits,52.0,0.5189,24.0,True,FF,5,0.262,100.0,0.5189,0.5188930952380952,0.296,0.62,0.0,38.5,heuristic,True,Hitting .296 vs Four-Seam Fastball,0
+2026-03-27,Cody Bellinger Over 0.5 Hits,65.0,0.65,24.0,True,FF,5,0.304,100.0,0.65,0.65,0.36,0.62,17.599999999999998,35.3,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-27,Kevin McGonigle Over 0.5 Hits,65.0,0.65,24.0,True,FF,1,0.319,100.0,0.65,0.65,0.36,0.62,11.1,11.1,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-27,Shohei Ohtani Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,4,0.32,100.0,0.65,0.65,0.18,0.62,8.0,39.0,heuristic,True,Hard-hit profile is elevated,1
+2026-03-28,Mike Trout Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.386,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-28,Nolan Schanuel Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,2,0.386,100.0,0.65,0.65,0.318,0.62,8.0,39.0,heuristic,True,Hitting .318 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-28,Chase DeLauter Over 0.5 Hits,65.0,0.65,24.0,False,FF,1,0.262,100.0,0.65,0.65,0.36,0.62,0.0,30.8,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-28,Gleyber Torres Over 0.5 Hits,59.0,0.5857,24.0,True,Four-Seam Fastball,4,0.319,100.0,0.5857,0.5857214285714286,0.232,0.62,8.0,39.0,heuristic,True,Model sees a blended edge from matchup context.,0
+2026-03-28,Steven Kwan Over 0.5 Hits,49.0,0.4902,24.0,False,FF,5,0.262,100.0,0.4902,0.4901880952380952,0.296,0.62,0.0,30.8,heuristic,True,Hitting .296 vs Four-Seam Fastball,0
+2026-03-28,Aaron Judge Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,4,0.304,100.0,0.65,0.65,0.18,0.62,8.0,39.0,heuristic,True,Hard-hit profile is elevated,1
+2026-03-28,Cody Bellinger Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,5,0.304,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-28,Kevin McGonigle Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.319,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-29,Mike Trout Over 0.5 Hits,65.0,0.65,24.0,False,Four-Seam Fastball,1,0.386,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-29,Nolan Schanuel Over 0.5 Hits,65.0,0.65,24.0,False,Four-Seam Fastball,2,0.386,100.0,0.65,0.65,0.318,0.62,8.0,39.0,heuristic,True,Hitting .318 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-29,Chase DeLauter Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.262,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-29,Steven Kwan Over 0.5 Hits,52.0,0.5175,24.0,True,Four-Seam Fastball,5,0.262,100.0,0.5175,0.5174680952380952,0.296,0.62,8.0,39.0,heuristic,True,Hitting .296 vs Four-Seam Fastball,0
+2026-03-29,Roman Anthony Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,4,0.347,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-29,Jonathan Aranda Over 0.5 Hits,65.0,0.65,24.0,False,Four-Seam Fastball,1,0.397,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-29,Yandy Diaz Over 0.5 Hits,65.0,0.65,24.0,False,Four-Seam Fastball,6,0.397,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-29,Vladimir Guerrero Jr. Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,5,0.358,100.0,0.65,0.65,0.343,0.62,8.0,39.0,heuristic,True,Hitting .343 vs Four-Seam Fastball,1
+2026-03-24,Mike Trout Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.386,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-24,Nolan Schanuel Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,2,0.386,100.0,0.65,0.65,0.318,0.62,8.0,39.0,heuristic,True,Hitting .318 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-24,Chase DeLauter Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.262,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-24,Yordan Alvarez Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,2,0.352,100.0,0.65,0.65,0.283,0.62,8.0,39.0,heuristic,True,Hitting .283 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-24,Gleyber Torres Over 0.5 Hits,59.0,0.5857,24.0,True,Four-Seam Fastball,4,0.319,100.0,0.5857,0.5857214285714286,0.232,0.62,8.0,39.0,heuristic,True,Model sees a blended edge from matchup context.,0
+2026-03-24,Steven Kwan Over 0.5 Hits,52.0,0.5175,24.0,True,Four-Seam Fastball,5,0.262,100.0,0.5175,0.5174680952380952,0.296,0.62,8.0,39.0,heuristic,True,Hitting .296 vs Four-Seam Fastball,0
+2026-03-24,Aaron Judge Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,4,0.304,100.0,0.65,0.65,0.18,0.62,8.0,39.0,heuristic,True,Hard-hit profile is elevated,1
+2026-03-24,Cody Bellinger Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,5,0.304,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-30,Mike Trout Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.386,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-30,Nolan Schanuel Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,2,0.386,100.0,0.65,0.65,0.318,0.62,8.0,39.0,heuristic,True,Hitting .318 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-30,Yordan Alvarez Over 0.5 Hits,65.0,0.65,24.0,False,Four-Seam Fastball,2,0.352,100.0,0.65,0.65,0.283,0.62,8.0,39.0,heuristic,True,Hitting .283 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-30,Chase DeLauter Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.262,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-30,Gleyber Torres Over 0.5 Hits,59.0,0.5857,24.0,True,Four-Seam Fastball,4,0.319,100.0,0.5857,0.5857214285714286,0.232,0.62,8.0,39.0,heuristic,True,Model sees a blended edge from matchup context.,0
+2026-03-30,Steven Kwan Over 0.5 Hits,52.0,0.5175,24.0,True,Four-Seam Fastball,5,0.262,100.0,0.5175,0.5174680952380952,0.296,0.62,8.0,39.0,heuristic,True,Hitting .296 vs Four-Seam Fastball,0
+2026-03-30,Aaron Judge Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,4,0.304,100.0,0.65,0.65,0.18,0.62,8.0,39.0,heuristic,True,Hard-hit profile is elevated,1
+2026-03-30,Cody Bellinger Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,5,0.304,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-31,Mike Trout Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,1,0.32,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-31,Nolan Schanuel Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,2,0.32,100.0,0.65,0.65,0.318,0.62,8.0,39.0,heuristic,True,Hitting .318 vs Four-Seam Fastball,1
+2026-03-31,Yordan Alvarez Over 0.5 Hits,65.0,0.65,24.0,True,Four-Seam Fastball,2,0.32,100.0,0.65,0.65,0.283,0.62,8.0,39.0,heuristic,True,Hitting .283 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-31,Chase DeLauter Over 0.5 Hits,65.0,0.65,24.0,False,Four-Seam Fastball,1,0.32,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball · Hard-hit profile is elevated,1
+2026-03-31,Gleyber Torres Over 0.5 Hits,59.0,0.5857,24.0,False,Four-Seam Fastball,4,0.32,100.0,0.5857,0.5857214285714286,0.232,0.62,8.0,39.0,heuristic,True,Model sees a blended edge from matchup context.,0
+2026-03-31,Steven Kwan Over 0.5 Hits,51.0,0.51,24.0,False,Four-Seam Fastball,5,0.32,100.0,0.51,0.5099680952380952,0.296,0.62,8.0,39.0,heuristic,True,Hitting .296 vs Four-Seam Fastball,0
+2026-03-31,Kevin McGonigle Over 0.5 Hits,65.0,0.65,24.0,False,Four-Seam Fastball,1,0.32,100.0,0.65,0.65,0.36,0.62,8.0,39.0,heuristic,True,Hitting .360 vs Four-Seam Fastball,1
+2026-03-31,Cody Bellinger Over 0.5 Hits,65.0,0.65,24.0,True,FF,5,0.32,100.0,0.65,0.65,0.36,0.62,14.299999999999999,35.699999999999996,heuristic,True,Hitting .360 vs Four-Seam Fastball,1

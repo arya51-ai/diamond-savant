@@ -1,0 +1,234 @@
+.arsenal-card{
+  border:1px solid rgba(33,48,74,.9);
+  border-radius:20px;
+  background:linear-gradient(180deg, rgba(14,18,29,.94), rgba(10,14,21,.94));
+  padding:16px;
+}
+
+.arsenal-card-head{
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+  align-items:flex-start;
+  margin-bottom:14px;
+}
+
+.arsenal-kicker{
+  color:var(--accent);
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  font-size:11px;
+  font-weight:900;
+  margin-bottom:6px;
+}
+
+.arsenal-title{
+  font-size:18px;
+  font-weight:900;
+  line-height:1.2;
+}
+
+.arsenal-subtitle{
+  color:var(--muted);
+  font-size:13px;
+  margin-top:4px;
+}
+
+.arsenal-badges{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:flex-end;
+}
+
+.arsenal-badge{
+  border-radius:999px;
+  padding:6px 10px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  border:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.04);
+}
+
+.arsenal-badge-primary{
+  color:#131313;
+  background:linear-gradient(135deg, #ffd740, #ffef9d);
+  border-color:rgba(255,215,64,.55);
+}
+
+.arsenal-badge-good{
+  color:#062312;
+  background:rgba(0,230,118,.9);
+  border-color:rgba(0,230,118,.4);
+}
+
+.arsenal-badge-bad{
+  color:#fff3f5;
+  background:rgba(255,23,68,.28);
+  border-color:rgba(255,23,68,.34);
+}
+
+.arsenal-grid{
+  display:grid;
+  grid-template-columns:minmax(240px, 40%) minmax(320px, 1fr);
+  gap:16px;
+}
+
+.arsenal-panel{
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:18px;
+  padding:14px;
+  background:rgba(255,255,255,.02);
+}
+
+.arsenal-panel-title{
+  font-size:13px;
+  font-weight:900;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:#dce8f8;
+  margin-bottom:12px;
+}
+
+.arsenal-usage-list{
+  display:grid;
+  gap:10px;
+}
+
+.arsenal-usage-row{
+  border:1px solid rgba(255,255,255,.04);
+  border-radius:14px;
+  padding:10px;
+  background:rgba(255,255,255,.02);
+}
+
+.arsenal-usage-row.is-primary{
+  border-color:rgba(255,215,64,.26);
+  box-shadow:0 0 0 1px rgba(255,215,64,.1) inset;
+}
+
+.arsenal-usage-meta,
+.arsenal-usage-detail{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  font-size:12px;
+}
+
+.arsenal-usage-meta{
+  margin-bottom:7px;
+  color:#eaf1ff;
+}
+
+.arsenal-usage-detail{
+  margin-top:7px;
+  color:var(--muted);
+}
+
+.arsenal-bar-shell{
+  height:11px;
+  border-radius:999px;
+  background:rgba(255,255,255,.06);
+  overflow:hidden;
+}
+
+.arsenal-bar-fill{
+  height:100%;
+  border-radius:999px;
+  background:linear-gradient(90deg, rgba(0,212,255,.86), rgba(77,187,255,1));
+}
+
+.arsenal-usage-row.is-primary .arsenal-bar-fill{
+  background:linear-gradient(90deg, #ffd740, #ffef9d);
+}
+
+.arsenal-table-wrap{
+  overflow:auto;
+}
+
+.arsenal-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.arsenal-table th,
+.arsenal-table td{
+  padding:10px 8px;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  text-align:left;
+  font-size:13px;
+}
+
+.arsenal-table th{
+  color:#97acc8;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  font-size:11px;
+}
+
+.arsenal-table tr.is-primary td:first-child strong{
+  color:#ffd740;
+}
+
+.arsenal-table tr.is-best{
+  background:rgba(0,230,118,.08);
+}
+
+.arsenal-table tr.is-worst{
+  background:rgba(255,23,68,.08);
+}
+
+.arsenal-summary{
+  margin-top:14px;
+  padding:12px 14px;
+  border-radius:14px;
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.05);
+  color:#d7e5f6;
+  line-height:1.55;
+  font-size:13px;
+}
+
+.arsenal-empty{
+  text-align:center;
+  padding:22px 18px;
+}
+
+.arsenal-empty-title{
+  font-weight:900;
+  margin-bottom:6px;
+}
+
+.arsenal-empty-copy{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.5;
+}
+
+.arsenal-toolbar{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin:14px 0;
+}
+
+.arsenal-shell{
+  margin-top:16px;
+}
+
+@media (max-width: 900px){
+  .arsenal-grid,
+  .arsenal-toolbar{
+    grid-template-columns:1fr;
+  }
+
+  .arsenal-card-head{
+    flex-direction:column;
+  }
+
+  .arsenal-badges{
+    justify-content:flex-start;
+  }
+}

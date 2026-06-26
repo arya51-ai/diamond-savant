@@ -1,0 +1,11 @@
+bet_id,date,game,market,selection,odds,stake,unit,result,pnl,running_pnl,source,notes
+1,2026-05-31,CHC@STL,First 5 Innings Total,Over 4.5,+100,50,1.0,win,+50,50,live_read,"Bot 3 STL 1st-and-2nd/0-out rally at 2-0; +100 was stale vs live run expectancy. Cashed in the 3rd (5 runs)."
+2,2026-05-31,CHC@STL,Full Game Total,Over 9.5,+100,50,1.0,loss,-50,0,live_read,"Final STL 5 CHC 1 = 6 runs (needed 10+). Cold game; settled 2026-06-01."
+3,2026-06-01,NYM@SEA,Player Prop - HR,Luke Raley Anytime HR,+500,15,0.3,pending,,0,homer_alignment,"Homer H98 #4 vs Austin Warren; model P 20.1% EV +20.6%"
+4,2026-06-01,SF@MIL,Player Prop - HR,Casey Schmitt Anytime HR,+500,15,0.3,pending,,0,homer_alignment,"Homer H97 #7 vs Shane Drohan; model P 20.1% EV +20.6%"
+5,2026-06-01,LAD@ARI,Player Prop - HR,Freddie Freeman Anytime HR,+600,15,0.3,pending,,0,homer_alignment,"Homer H93 #16 vs Eduardo Rodriguez; model P 17.7% EV +24.0%"
+6,2026-06-01,KC@CIN,Player Prop - HR,Nathaniel Lowe Anytime HR,+400,10,0.2,pending,,0,homer_alignment,"Homer H97 #6 vs Luinder Avila; model P 21.4% EV +7.2%"
+7,2026-06-01,KC@CIN,Player Prop - HR,Spencer Steer Anytime HR,+450,10,0.2,pending,,0,homer_alignment,"Homer H94 #12 vs Luinder Avila; model P 19.3% EV +6.0%; correlated w/ bet 6 (same game/pitcher)"
+8,2026-06-01,TEX@STL,Player Prop - HR,Brandon Nimmo Anytime HR,+545,10,0.2,pending,,0,homer_alignment,"Homer H90 #19 vs Michael McGreevy; model P 18.2% EV +17.4%"
+9,2026-06-01,DET@TB,Player Prop - HR,Dillon Dingler Anytime HR,+700,10,0.2,win,+70,70,homer_alignment,"Homer H97 #5 vs Griffin Jax; model P 18.4% EV +47.5% (dart). HIT — homered. +$70."
+10,2026-06-01,3-leg parlay,HR Parlay +50% boost,Wood + Witt Jr + Soto each 1+ HR,+10688,50,1.0,pending,,0,boosted_parlay,"theScore; legs Wood +325 / Witt +325 / Soto +300; 50pct MLB boost; payout $5393.75. Discretionary lottery (model passed these as straights, -EV short prices); boost makes parlay ~breakeven/+EV. P(all 3)~1.1pct."

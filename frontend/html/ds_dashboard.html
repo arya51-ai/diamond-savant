@@ -1,0 +1,172 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;title&gt;Diamond Savant&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script src="https://cdn.jsdelivr.net/npm/chart.js"&gt;&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;style&gt;</span></p>
+<p class="p1"><span class="s1">:root {</span></p>
+<p class="p1"><span class="s1">--bg:#07090f; --bg2:#0d1117; --bg3:#161b27;</span></p>
+<p class="p1"><span class="s1">--border:#21304a; --accent:#00d4ff;</span></p>
+<p class="p1"><span class="s1">--green:#00e676; --red:#ff1744; --yellow:#ffd740;</span></p>
+<p class="p1"><span class="s1">--text:#e8eaf6; --muted:#5a6e8a;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">body {</span></p>
+<p class="p1"><span class="s1">margin:0;</span></p>
+<p class="p1"><span class="s1">font-family:system-ui;</span></p>
+<p class="p1"><span class="s1">background:var(--bg);</span></p>
+<p class="p1"><span class="s1">color:var(--text);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">header {</span></p>
+<p class="p1"><span class="s1">padding:16px;</span></p>
+<p class="p1"><span class="s1">border-bottom:1px solid var(--border);</span></p>
+<p class="p1"><span class="s1">display:flex;</span></p>
+<p class="p1"><span class="s1">justify-content:space-between;</span></p>
+<p class="p1"><span class="s1">background:var(--bg2);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">nav {</span></p>
+<p class="p1"><span class="s1">display:flex;</span></p>
+<p class="p1"><span class="s1">gap:10px;</span></p>
+<p class="p1"><span class="s1">padding:10px;</span></p>
+<p class="p1"><span class="s1">border-bottom:1px solid var(--border);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.nav-btn {</span></p>
+<p class="p1"><span class="s1">background:var(--bg3);</span></p>
+<p class="p1"><span class="s1">border:1px solid var(--border);</span></p>
+<p class="p1"><span class="s1">color:var(--text);</span></p>
+<p class="p1"><span class="s1">padding:8px 12px;</span></p>
+<p class="p1"><span class="s1">border-radius:8px;</span></p>
+<p class="p1"><span class="s1">cursor:pointer;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.nav-btn.active {</span></p>
+<p class="p1"><span class="s1">background:var(--accent);</span></p>
+<p class="p1"><span class="s1">color:#000;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.page { display:none; padding:16px; }</span></p>
+<p class="p1"><span class="s1">.page.active { display:block; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.cards-grid {</span></p>
+<p class="p1"><span class="s1">display:grid;</span></p>
+<p class="p1"><span class="s1">grid-template-columns:repeat(auto-fill,minmax(320px,1fr));</span></p>
+<p class="p1"><span class="s1">gap:14px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.pred-card {</span></p>
+<p class="p1"><span class="s1">background:var(--bg2);</span></p>
+<p class="p1"><span class="s1">border:1px solid var(--border);</span></p>
+<p class="p1"><span class="s1">border-radius:12px;</span></p>
+<p class="p1"><span class="s1">padding:14px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;header&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div&gt;💎 Diamond Savant&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="loadData()"&gt;Refresh&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/header&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;nav&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button class="nav-btn active" onclick="showPage('board', this)"&gt;Board&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button class="nav-btn" onclick="showPage('tracker', this)"&gt;Tracker&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/nav&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="page-board" class="page active"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div id="board" class="cards-grid"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="page-tracker" class="page"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;table id="trackerTable"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;thead&gt;</span></p>
+<p class="p1"><span class="s1">&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1">&lt;th&gt;Game&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1">&lt;th&gt;Pick&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1">&lt;th&gt;Result&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/thead&gt;</span></p>
+<p class="p1"><span class="s1">&lt;tbody&gt;&lt;/tbody&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/table&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script&gt;</span></p>
+<p class="p1"><span class="s1">let data = [];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function showPage(id, btn) {</span></p>
+<p class="p1"><span class="s1">document.querySelectorAll('.page').forEach(p =&gt; p.classList.remove('active'));</span></p>
+<p class="p1"><span class="s1">document.querySelectorAll('.nav-btn').forEach(b =&gt; b.classList.remove('active'));</span></p>
+<p class="p1"><span class="s1">document.getElementById('page-' + id).classList.add('active');</span></p>
+<p class="p1"><span class="s1">btn.classList.add('active');</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function loadData() {</span></p>
+<p class="p1"><span class="s1">data = [</span></p>
+<p class="p1"><span class="s1">{game:"NYY vs BOS", pick:"Yankees ML", score:78, result:"Win"},</span></p>
+<p class="p1"><span class="s1">{game:"LAD vs SF", pick:"Dodgers ML", score:65, result:"Loss"},</span></p>
+<p class="p1"><span class="s1">{game:"TOR vs TB", pick:"Blue Jays ML", score:82, result:"Win"}</span></p>
+<p class="p1"><span class="s1">];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">renderBoard();</span></p>
+<p class="p1"><span class="s1">renderTable();</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function renderBoard() {</span></p>
+<p class="p1"><span class="s1">const el = document.getElementById('board');</span></p>
+<p class="p1"><span class="s1">el.innerHTML = '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">data.forEach(d =&gt; {</span></p>
+<p class="p1"><span class="s1">el.innerHTML += `</span></p>
+<p class="p1"><span class="s1">&lt;div class="pred-card"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div&gt;${d.game}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div style="color:var(--muted)"&gt;${d.pick}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">`;</span></p>
+<p class="p1"><span class="s1">});</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function renderTable() {</span></p>
+<p class="p1"><span class="s1">const body = document.querySelector('#trackerTable tbody');</span></p>
+<p class="p1"><span class="s1">body.innerHTML = '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">data.forEach(d =&gt; {</span></p>
+<p class="p1"><span class="s1">body.innerHTML += `</span></p>
+<p class="p1"><span class="s1">&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1">&lt;td&gt;${d.game}&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1">&lt;td&gt;${d.pick}&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1">&lt;td&gt;${d.result}&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1">`;</span></p>
+<p class="p1"><span class="s1">});</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">document.addEventListener('DOMContentLoaded', loadData);</span></p>
+<p class="p1"><span class="s1">&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>

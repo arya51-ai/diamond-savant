@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diamond Savant — Today's Card · 2026-05-31</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+:root{
+  --bg:#0a0806; --bg2:#141009; --bg3:#1d1710; --bg4:#261e12;
+  --border:#3a2f1d; --border2:#54422a;
+  --amber:#ffb000; --amber-soft:#ffd27f; --gold:#f5c451;
+  --text:#f3ead6; --muted:#a8966f; --muted2:#7c6c4c;
+  --hot:#ff5a3c; --cold:#3aa0ff; --green:#4fd1a1; --purple:#c79bff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1200px 700px at 50% -10%,#1a140b 0%,var(--bg) 60%);
+  color:var(--text);font-family:'Bricolage Grotesque',system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;line-height:1.45;padding-bottom:60px}
+.mono{font-family:'JetBrains Mono',monospace}
+a{color:var(--amber)}
+
+header{display:flex;align-items:center;gap:14px;padding:18px 22px;
+  border-bottom:1px solid var(--border);background:linear-gradient(180deg,#160f07,#0d0a06);
+  position:sticky;top:0;z-index:30;backdrop-filter:blur(6px)}
+.logo{font-size:24px;font-weight:800;letter-spacing:-.5px;color:var(--amber);display:flex;align-items:center;gap:9px}
+.logo span{font-size:11px;color:var(--muted);font-weight:500;letter-spacing:2px;text-transform:uppercase}
+.hdr-right{margin-left:auto;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hdr-date{font-size:13px;color:var(--muted)}
+.hdr-date b{color:var(--gold)}
+.btn{background:var(--bg3);border:1px solid var(--border2);color:var(--amber-soft);
+  padding:8px 14px;border-radius:8px;font:600 13px 'Bricolage Grotesque';cursor:pointer;transition:.15s}
+.btn:hover{background:var(--bg4);border-color:var(--amber)}
+
+.wrap{max-width:1180px;margin:0 auto;padding:22px}
+
+/* honest banner */
+.note{border:1px solid var(--border2);border-left:3px solid var(--amber);
+  background:linear-gradient(90deg,rgba(255,176,0,.07),transparent);
+  border-radius:10px;padding:14px 18px;margin-bottom:20px;font-size:13.5px;color:#e7dcc2}
+.note b{color:var(--gold)}
+.note.warn{border-left-color:var(--hot);background:linear-gradient(90deg,rgba(255,90,60,.07),transparent)}
+
+/* KPI strip */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.kpi{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.kpi .v{font:800 26px 'Bricolage Grotesque';color:var(--gold);letter-spacing:-.5px}
+.kpi .l{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-top:3px}
+.kpi .s{font-size:11px;color:var(--muted2);margin-top:4px}
+
+h2{font-size:18px;font-weight:700;margin:26px 0 12px;color:var(--amber-soft);
+  display:flex;align-items:center;gap:9px}
+h2 .tag{font-size:11px;color:var(--muted);font-weight:500;letter-spacing:1px;text-transform:uppercase}
+
+.chart-card{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:8px}
+#scoreChartWrap{height:330px}
+
+/* signal cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;transition:.18s}
+.card:hover{border-color:var(--border2);transform:translateY(-2px)}
+.card-top{display:flex;align-items:flex-start;gap:12px;padding:15px 16px 10px}
+.rankbubble{flex:0 0 auto;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  font:800 18px 'JetBrains Mono';color:#1a1206;background:linear-gradient(135deg,var(--amber),var(--gold))}
+.card-top .who{flex:1;min-width:0}
+.card-top .bat{font-size:17px;font-weight:700;letter-spacing:-.3px;line-height:1.2}
+.card-top .bat .team{font-size:11px;color:var(--muted);font-weight:600;margin-left:6px;
+  border:1px solid var(--border2);padding:1px 5px;border-radius:5px}
+.card-top .vs{font-size:12.5px;color:var(--muted);margin-top:3px}
+.card-top .vs b{color:var(--amber-soft);font-weight:600}
+.card-top .game{font-size:11px;color:var(--muted2);margin-top:2px;letter-spacing:.5px}
+.scorechip{flex:0 0 auto;text-align:center}
+.scorechip .n{font:800 22px 'JetBrains Mono';color:var(--gold);line-height:1}
+.scorechip .x{font-size:9.5px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+
+.labwrap{display:flex;gap:8px;padding:4px 14px 8px;align-items:center;justify-content:center}
+svg.lab{width:100%;max-width:300px;height:auto;display:block}
+
+.why{padding:10px 16px 14px;font-size:12.8px;color:#ddd0b4;border-top:1px solid var(--border)}
+.why .h{font-size:10.5px;color:var(--amber);letter-spacing:1.4px;text-transform:uppercase;margin-bottom:5px;font-weight:700}
+.why em{color:var(--gold);font-style:normal;font-weight:600}
+
+.arsenal{display:flex;flex-wrap:wrap;gap:5px;padding:0 16px 15px}
+.pchip{font:600 10.5px 'JetBrains Mono';padding:3px 7px;border-radius:6px;border:1px solid var(--border2);
+  display:flex;align-items:center;gap:5px;color:#e7dcc2}
+.pdot{width:8px;height:8px;border-radius:50%;flex:0 0 auto}
+
+/* legend */
+.legend{display:flex;flex-wrap:wrap;gap:18px;align-items:center;background:var(--bg2);
+  border:1px solid var(--border);border-radius:12px;padding:12px 18px;margin-bottom:20px;font-size:12px;color:var(--muted)}
+.legend .grp{display:flex;align-items:center;gap:8px}
+.legend .sw{width:14px;height:14px;border-radius:4px}
+.gradbar{width:120px;height:12px;border-radius:6px;
+  background:linear-gradient(90deg,var(--cold),#2a2114 50%,var(--hot))}
+
+footer{max-width:1180px;margin:30px auto 0;padding:18px 22px;border-top:1px solid var(--border);
+  font-size:11.5px;color:var(--muted2);line-height:1.7}
+footer b{color:var(--muted)}
+
+@media(max-width:740px){
+  .kpis{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+  header{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">⚾ Diamond Savant <span>Homer Alignment</span></div>
+  <div class="hdr-right">
+    <div class="hdr-date">Card for <b id="dateLbl">2026-05-31</b> · <span id="nSignals">12</span> signals · 15-game slate</div>
+    <button class="btn" onclick="exportCSV()">⤓ Export CSV</button>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="note">
+    <b>What this board is.</b> These are <b>Homer Alignment</b> signals — the one model edge in this tool that
+    is backtested and real. It scores each <b>hitter × today's starting pitcher</b> matchup by overlaying the
+    batter's hot-zone power map onto where that pitcher actually locates his pitches. In a leak-free backtest
+    (train &lt; May 1 → test May), the <b>top-10 daily signals homered at 2.13× the league base rate</b>
+    (22.4% vs 10.5%, n=290; AUC 0.56). It is a <b>relative</b> edge for shopping HR / total-bases props — not a promise.
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="v" id="kTop">100</div><div class="l">Top Score</div><div class="s">Alvarez · Harper</div></div>
+    <div class="kpi"><div class="v">2.13×</div><div class="l">Backtested HR Rate</div><div class="s">top-10 vs base, n=290</div></div>
+    <div class="kpi"><div class="v">22.4%</div><div class="l">HR Hit Rate (top-10)</div><div class="s">vs 10.5% base</div></div>
+    <div class="kpi"><div class="v">0.56</div><div class="l">Model AUC</div><div class="s">modest, real, honest</div></div>
+  </div>
+
+  <h2>📊 Today's Top Signals <span class="tag">Homer Alignment score · 0–100</span></h2>
+  <div class="chart-card"><div id="scoreChartWrap"><canvas id="scoreChart"></canvas></div></div>
+
+  <div class="legend">
+    <div class="grp"><b style="color:var(--text)">Hot/Cold zones:</b><span>cold</span><div class="gradbar"></div><span>hot (batter xwOBACON)</span></div>
+    <div class="grp"><span class="sw" style="background:var(--amber)"></span> Fastball (FF/SI/FC)</div>
+    <div class="grp"><span class="sw" style="background:var(--cold)"></span> Breaking (SL/CU/ST)</div>
+    <div class="grp"><span class="sw" style="background:var(--green)"></span> Offspeed (CH/FS/FO)</div>
+    <div class="grp"><span>bubble size = usage %</span></div>
+  </div>
+
+  <h2>🎯 Visual Breakdowns <span class="tag">catcher's-eye · pitcher arsenal over batter hot-zones</span></h2>
+  <div class="cards" id="cards"></div>
+
+  <div class="note warn" style="margin-top:24px">
+    <b>The rest of the board, honestly.</b> The <b>moneyline model</b> sits at AUC ~0.54 and today's signals all cluster
+    at 44–56% — it is well-calibrated but shows <b>no demonstrated edge vs the market</b>, so it's context, not a bet.
+    The <b>K / NRFI / hits / RBI props are data-starved and experimental</b> (they output near-constant probabilities) —
+    do not bet them. Today, the Homer Alignment board above is the only signal worth acting on, and only as +EV prop shopping.
+  </div>
+
+</div>
+
+<footer>
+  <b>Methodology.</b> Homer Alignment = weighted dot product of (a) the starting pitcher's per-zone pitch-location
+  distribution and (b) the batter's xwOBACON-by-zone power surface, built point-in-time from Statcast pitch data
+  (no future leakage). Score is percentile-scaled 0–100 across the slate. The visual shows each pitcher's average
+  pitch locations (bubbles, sized by usage) plotted over the batter's 3×3 hot-zone grid (red = the batter does damage there).
+  High alignment = a pitcher who lives where the hitter crushes. &nbsp;·&nbsp;
+  <b>Not financial advice.</b> HR props are longshots; a 22% hit rate still misses ~78% of the time. The edge is in
+  finding books that misprice these matchups, with disciplined fractional-Kelly staking (cap 5%). &nbsp;·&nbsp;
+  Diamond Savant · generated 2026-05-31 from <span class="mono">homer_alignment.json</span>.
+</footer>
+
+<script>
+/* ===== DATA (embedded — top 12 of today's Homer board, joined to zone + arsenal) ===== */
+const PICKS = [{"rank":1,"score":100,"batter":"Yordan Alvarez","batter_id":"670541","team":"HOU","pitcher":"Jacob Misiorowski","pitcher_id":"694819","game":"MIL@HOU","zones":{"z1":-0.0506,"z2":-0.0259,"z3":-0.0365,"z4":-0.0273,"z5":0.0745,"z6":0.0338,"z7":-0.0206,"z8":-0.0144,"z9":0.1101},"arsenal":[{"type":"FF","label":"4-Seam Fastball","usage":0.6,"px":0.071,"pz":2.877,"velo":99.5},{"type":"SL","label":"Slider","usage":0.227,"px":0.374,"pz":2.285,"velo":94.2},{"type":"CU","label":"Curveball","usage":0.141,"px":0.066,"pz":1.906,"velo":86.8},{"type":"CH","label":"Changeup","usage":0.032,"px":-0.319,"pz":1.808,"velo":91.4}]},{"rank":2,"score":100,"batter":"Bryce Harper","batter_id":"547180","team":"PHI","pitcher":"Yoshinobu Yamamoto","pitcher_id":"808967","game":"PHI@LAD","zones":{"z1":-0.0484,"z2":-0.0483,"z3":-0.0556,"z4":-0.0268,"z5":0.0572,"z6":0.0449,"z7":-0.0185,"z8":0.0367,"z9":-0.0226},"arsenal":[{"type":"FS","label":"Split-Finger","usage":0.282,"px":-0.224,"pz":1.468,"velo":91.2},{"type":"FF","label":"4-Seam Fastball","usage":0.257,"px":-0.017,"pz":2.69,"velo":95.7},{"type":"FC","label":"Cutter","usage":0.148,"px":0.388,"pz":2.263,"velo":91.1},{"type":"CU","label":"Curveball","usage":0.13,"px":0.063,"pz":1.868,"velo":76.7},{"type":"SI","label":"Sinker","usage":0.115,"px":-0.161,"pz":2.283,"velo":95.1},{"type":"SL","label":"Slider","usage":0.068,"px":0.428,"pz":1.846,"velo":86.9}]},{"rank":3,"score":99,"batter":"Michael Harris II","batter_id":"671739","team":"ATL","pitcher":"Nick Lodolo","pitcher_id":"666157","game":"ATL@CIN","zones":{"z1":0.0084,"z2":-0.0345,"z3":0.0516,"z4":-0.0124,"z5":0.0013,"z6":0.0317,"z7":-0.0494,"z8":0.0333,"z9":-0.0521},"arsenal":[{"type":"SI","label":"Sinker","usage":0.311,"px":-0.002,"pz":2.335,"velo":94.1},{"type":"CU","label":"Curveball","usage":0.274,"px":-0.324,"pz":1.754,"velo":82.0},{"type":"CH","label":"Changeup","usage":0.208,"px":0.355,"pz":1.708,"velo":88.6},{"type":"FF","label":"4-Seam Fastball","usage":0.207,"px":-0.232,"pz":2.945,"velo":94.3}]},{"rank":4,"score":99,"batter":"Drake Baldwin","batter_id":"686948","team":"ATL","pitcher":"Nick Lodolo","pitcher_id":"666157","game":"ATL@CIN","zones":{"z1":-0.0705,"z2":-0.0458,"z3":-0.0567,"z4":-0.0189,"z5":0.0575,"z6":0.0747,"z7":-0.0563,"z8":-0.0047,"z9":0.0104},"arsenal":[{"type":"SI","label":"Sinker","usage":0.311,"px":-0.002,"pz":2.335,"velo":94.1},{"type":"CU","label":"Curveball","usage":0.274,"px":-0.324,"pz":1.754,"velo":82.0},{"type":"CH","label":"Changeup","usage":0.208,"px":0.355,"pz":1.708,"velo":88.6},{"type":"FF","label":"4-Seam Fastball","usage":0.207,"px":-0.232,"pz":2.945,"velo":94.3}]},{"rank":5,"score":99,"batter":"Bobby Witt Jr.","batter_id":"677951","team":"KC","pitcher":"Jack Leiter","pitcher_id":"683004","game":"KC@TEX","zones":{"z1":-0.0403,"z2":0.0475,"z3":0.0173,"z4":0.0037,"z5":-0.0236,"z6":0.0534,"z7":-0.0359,"z8":-0.0156,"z9":-0.078},"arsenal":[{"type":"FF","label":"4-Seam Fastball","usage":0.359,"px":0.123,"pz":2.753,"velo":96.7},{"type":"CH","label":"Changeup","usage":0.187,"px":0.038,"pz":1.992,"velo":90.1},{"type":"SL","label":"Slider","usage":0.18,"px":0.43,"pz":1.827,"velo":86.8},{"type":"FC","label":"Cutter","usage":0.106,"px":0.561,"pz":2.757,"velo":93.1},{"type":"SI","label":"Sinker","usage":0.089,"px":-0.383,"pz":2.564,"velo":96.0},{"type":"CU","label":"Curveball","usage":0.078,"px":0.252,"pz":1.901,"velo":81.8}]},{"rank":6,"score":99,"batter":"Aaron Judge","batter_id":"592450","team":"NYY","pitcher":"Jacob Lopez","pitcher_id":"682052","game":"NYY@OAK","zones":{"z1":0.0014,"z2":0.0064,"z3":-0.0272,"z4":0.1497,"z5":0.0854,"z6":-0.0307,"z7":-0.0138,"z8":0.0335,"z9":-0.0665},"arsenal":[{"type":"FF","label":"4-Seam Fastball","usage":0.343,"px":0.11,"pz":2.686,"velo":90.5},{"type":"SL","label":"Slider","usage":0.298,"px":-0.078,"pz":1.761,"velo":77.5},{"type":"FC","label":"Cutter","usage":0.196,"px":0.127,"pz":2.911,"velo":86.5},{"type":"CH","label":"Changeup","usage":0.101,"px":0.748,"pz":1.951,"velo":83.2},{"type":"SI","label":"Sinker","usage":0.061,"px":0.503,"pz":2.307,"velo":89.7}]},{"rank":7,"score":98,"batter":"James Wood","batter_id":"695578","team":"WSH","pitcher":"Griffin Canning","pitcher_id":"656288","game":"SD@WSH","zones":{"z1":-0.0355,"z2":0.0297,"z3":-0.0589,"z4":-0.0147,"z5":0.1066,"z6":-0.053,"z7":-0.0935,"z8":-0.0349,"z9":-0.0557},"arsenal":[{"type":"CH","label":"Changeup","usage":0.28,"px":-0.398,"pz":1.702,"velo":90.0},{"type":"FF","label":"4-Seam Fastball","usage":0.257,"px":0.113,"pz":2.892,"velo":94.4},{"type":"SL","label":"Slider","usage":0.237,"px":0.146,"pz":1.84,"velo":87.4},{"type":"SI","label":"Sinker","usage":0.129,"px":-0.045,"pz":2.648,"velo":94.0},{"type":"ST","label":"Sweeper","usage":0.049,"px":0.503,"pz":2.504,"velo":86.1},{"type":"FC","label":"Cutter","usage":0.041,"px":0.164,"pz":2.382,"velo":89.6}]},{"rank":8,"score":98,"batter":"Willson Contreras","batter_id":"575929","team":"BOS","pitcher":"Tanner Bibee","pitcher_id":"676440","game":"BOS@CLE","zones":{"z1":-0.0722,"z2":-0.0017,"z3":-0.0401,"z4":-0.0575,"z5":0.0091,"z6":0.0598,"z7":-0.0045,"z8":0.1126,"z9":0.0267},"arsenal":[{"type":"FF","label":"4-Seam Fastball","usage":0.283,"px":0.006,"pz":2.96,"velo":94.0},{"type":"FC","label":"Cutter","usage":0.27,"px":0.564,"pz":1.872,"velo":85.9},{"type":"CH","label":"Changeup","usage":0.181,"px":-0.22,"pz":2.347,"velo":81.0},{"type":"SI","label":"Sinker","usage":0.153,"px":-0.065,"pz":2.372,"velo":93.9},{"type":"CU","label":"Curveball","usage":0.099,"px":0.288,"pz":1.982,"velo":78.0},{"type":"ST","label":"Sweeper","usage":0.014,"px":0.949,"pz":1.98,"velo":83.4}]},{"rank":9,"score":98,"batter":"Casey Schmitt","batter_id":"669477","team":"SF","pitcher":"Tanner Gordon","pitcher_id":"685299","game":"SF@COL","zones":{"z1":-0.0046,"z2":-0.0096,"z3":-0.0272,"z4":0.008,"z5":0.0059,"z6":-0.0349,"z7":0.0811,"z8":0.0614,"z9":0.0047},"arsenal":[{"type":"FF","label":"4-Seam Fastball","usage":0.352,"px":-0.095,"pz":2.85,"velo":93.1},{"type":"SL","label":"Slider","usage":0.265,"px":0.212,"pz":2.075,"velo":86.4},{"type":"CH","label":"Changeup","usage":0.213,"px":-0.295,"pz":1.794,"velo":84.7},{"type":"CU","label":"Curveball","usage":0.097,"px":-0.259,"pz":2.245,"velo":80.5},{"type":"SI","label":"Sinker","usage":0.074,"px":-0.488,"pz":2.283,"velo":91.9}]},{"rank":10,"score":98,"batter":"Ben Rice","batter_id":"700250","team":"NYY","pitcher":"Jacob Lopez","pitcher_id":"682052","game":"NYY@OAK","zones":{"z1":-0.0304,"z2":0.0859,"z3":0.1926,"z4":-0.0405,"z5":0.0539,"z6":0.0358,"z7":-0.0417,"z8":0.0081,"z9":-0.0441},"arsenal":[{"type":"FF","label":"4-Seam Fastball","usage":0.343,"px":0.11,"pz":2.686,"velo":90.5},{"type":"SL","label":"Slider","usage":0.298,"px":-0.078,"pz":1.761,"velo":77.5},{"type":"FC","label":"Cutter","usage":0.196,"px":0.127,"pz":2.911,"velo":86.5},{"type":"CH","label":"Changeup","usage":0.101,"px":0.748,"pz":1.951,"velo":83.2},{"type":"SI","label":"Sinker","usage":0.061,"px":0.503,"pz":2.307,"velo":89.7}]},{"rank":11,"score":97,"batter":"Juan Soto","batter_id":"665742","team":"NYM","pitcher":"John King","pitcher_id":"667463","game":"MIA@NYM","zones":{"z1":0.0233,"z2":-0.0315,"z3":-0.0609,"z4":0.0322,"z5":0.1227,"z6":-0.0761,"z7":0.0562,"z8":0.0121,"z9":0.0866},"arsenal":[{"type":"SI","label":"Sinker","usage":0.284,"px":0.514,"pz":2.278,"velo":90.9},{"type":"SL","label":"Slider","usage":0.234,"px":-0.374,"pz":1.914,"velo":82.5},{"type":"CH","label":"Changeup","usage":0.183,"px":0.324,"pz":1.647,"velo":83.0},{"type":"ST","label":"Sweeper","usage":0.151,"px":-0.539,"pz":1.876,"velo":81.5},{"type":"CU","label":"Curveball","usage":0.098,"px":0.139,"pz":2.063,"velo":79.2},{"type":"FF","label":"4-Seam Fastball","usage":0.05,"px":0.352,"pz":3.224,"velo":91.1}]},{"rank":12,"score":97,"batter":"Randal Grichuk","batter_id":"545341","team":"NYY","pitcher":"Jacob Lopez","pitcher_id":"682052","game":"NYY@OAK","zones":{"z1":-0.0285,"z2":-0.0878,"z3":0.0225,"z4":-0.0905,"z5":-0.0087,"z6":-0.0843,"z7":0.0939,"z8":0.0433,"z9":-0.011},"arsenal":[{"type":"FF","label":"4-Seam Fastball","usage":0.343,"px":0.11,"pz":2.686,"velo":90.5},{"type":"SL","label":"Slider","usage":0.298,"px":-0.078,"pz":1.761,"velo":77.5},{"type":"FC","label":"Cutter","usage":0.196,"px":0.127,"pz":2.911,"velo":86.5},{"type":"CH","label":"Changeup","usage":0.101,"px":0.748,"pz":1.951,"velo":83.2},{"type":"SI","label":"Sinker","usage":0.061,"px":0.503,"pz":2.307,"velo":89.7}]}];
+
+/* ===== zone geometry (catcher's-eye) ===== */
+const SZ={pxMin:-0.83,pxMax:0.83,pzBot:1.5,pzTop:3.5};      // strike-zone box (ft)
+const VIEW={pxMin:-1.45,pxMax:1.45,pzMin:0.75,pzMax:4.05};  // plotted window (ft)
+const ZNAME={z1:'high-left',z2:'high-middle',z3:'high-right',z4:'middle-left',z5:'the heart (middle-middle)',
+  z6:'middle-right',z7:'low-left',z8:'low-middle',z9:'low-right'};
+// zone -> (col,row): col 0=left..2=right, row 0=top..2=bottom
+const ZPOS={z1:[0,0],z2:[1,0],z3:[2,0],z4:[0,1],z5:[1,1],z6:[2,1],z7:[0,2],z8:[1,2],z9:[2,2]};
+function zoneCenter(z){const[c,r]=ZPOS[z];
+  const px=SZ.pxMin+(SZ.pxMax-SZ.pxMin)*((c+0.5)/3);
+  const pz=SZ.pzTop-(SZ.pzTop-SZ.pzBot)*((r+0.5)/3);
+  return{px,pz};}
+const W=300,H=330,PAD=14;
+const xPx=px=>PAD+((px-VIEW.pxMin)/(VIEW.pxMax-VIEW.pxMin))*(W-2*PAD);
+const yPz=pz=>PAD+(1-(pz-VIEW.pzMin)/(VIEW.pzMax-VIEW.pzMin))*(H-2*PAD);
+
+function family(t){
+  if(['FF','SI','FC'].includes(t))return'fb';
+  if(['SL','CU','ST','SV','KC','SC'].includes(t))return'br';
+  return'os';
+}
+const FAMCOLOR={fb:'#ffb000',br:'#3aa0ff',os:'#4fd1a1'};
+function zoneColor(v){           // diverging cold(blue)->dark->hot(red), domain ±0.12
+  const t=Math.max(-1,Math.min(1,v/0.12));
+  if(t>=0)return`rgba(255,90,60,${(0.12+t*0.78).toFixed(3)})`;
+  return`rgba(58,160,255,${(0.12+(-t)*0.7).toFixed(3)})`;
+}
+
+function nearestZone(px,pz){let best='z5',bd=1e9;
+  for(const z in ZPOS){const c=zoneCenter(z);const d=(c.px-px)**2+(c.pz-pz)**2;
+    if(d<bd){bd=d;best=z;}}return best;}
+
+function buildLab(p){
+  const cw=(SZ.pxMax-SZ.pxMin)/3, ch=(SZ.pzTop-SZ.pzBot)/3;
+  let cells='';
+  for(const z in ZPOS){const[c,r]=ZPOS[z];
+    const x0=xPx(SZ.pxMin+c*cw), x1=xPx(SZ.pxMin+(c+1)*cw);
+    const y0=yPz(SZ.pzTop-r*ch), y1=yPz(SZ.pzTop-(r+1)*ch);
+    const v=p.zones[z];
+    cells+=`<rect x="${x0}" y="${y0}" width="${x1-x0}" height="${y1-y0}" fill="${zoneColor(v)}" stroke="rgba(255,210,127,.18)" stroke-width="1"/>`;
+    cells+=`<text x="${(x0+x1)/2}" y="${(y0+y1)/2+3}" text-anchor="middle" font-size="9" font-family="JetBrains Mono" fill="rgba(255,255,255,.55)">${v>0?'+':''}${(v*100).toFixed(0)}</text>`;
+  }
+  // strike-zone outline
+  const zx0=xPx(SZ.pxMin),zx1=xPx(SZ.pxMax),zy0=yPz(SZ.pzTop),zy1=yPz(SZ.pzBot);
+  const box=`<rect x="${zx0}" y="${zy0}" width="${zx1-zx0}" height="${zy1-zy0}" fill="none" stroke="rgba(255,210,127,.55)" stroke-width="1.6"/>`;
+  // home plate hint
+  const plate=`<path d="M ${xPx(-0.4)} ${H-PAD+2} L ${xPx(0.4)} ${H-PAD+2} L ${xPx(0.4)} ${H-PAD-4} L ${xPx(0)} ${H-PAD-9} L ${xPx(-0.4)} ${H-PAD-4} Z" fill="rgba(255,255,255,.07)" stroke="rgba(255,210,127,.25)" stroke-width="1"/>`;
+  // pitch bubbles (sorted big->small so labels of big ones sit on top)
+  let bubbles='';
+  [...p.arsenal].sort((a,b)=>b.usage-a.usage).forEach(pt=>{
+    const cx=xPx(pt.px),cy=yPz(pt.pz),r=6+pt.usage*40;
+    const col=FAMCOLOR[family(pt.type)];
+    bubbles+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${col}" fill-opacity="0.30" stroke="${col}" stroke-width="1.6"><title>${pt.label} — ${(pt.usage*100).toFixed(0)}% usage, ${pt.velo} mph</title></circle>`;
+    if(r>=11)bubbles+=`<text x="${cx}" y="${cy+3.5}" text-anchor="middle" font-size="10" font-weight="700" font-family="JetBrains Mono" fill="#fff" style="pointer-events:none">${pt.type}</text>`;
+  });
+  return `<svg class="lab" viewBox="0 0 ${W} ${H}">
+    <rect x="0" y="0" width="${W}" height="${H}" fill="#0e0a06" rx="10"/>
+    ${cells}${box}${plate}${bubbles}
+    <text x="${PAD}" y="${H-2}" font-size="9" font-family="JetBrains Mono" fill="rgba(168,150,111,.8)">low</text>
+    <text x="${W-PAD}" y="${H-2}" text-anchor="end" font-size="9" font-family="JetBrains Mono" fill="rgba(168,150,111,.8)">catcher's-eye view</text>
+  </svg>`;
+}
+
+function buildWhy(p){
+  // batter hottest zone
+  let hz='z5',hv=-9;for(const z in p.zones){if(p.zones[z]>hv){hv=p.zones[z];hz=z;}}
+  // pitcher's top pitch + where it lives
+  const top=[...p.arsenal].sort((a,b)=>b.usage-a.usage)[0];
+  const tz=nearestZone(top.px,top.pz);
+  // how much of arsenal (by usage) lands in the batter's hot (positive) zones
+  let hotUse=0;p.arsenal.forEach(pt=>{const z=nearestZone(pt.px,pt.pz);if(p.zones[z]>0)hotUse+=pt.usage;});
+  const hotPct=Math.round(hotUse*100);
+  return `<div class="h">Why it aligns</div>
+    <em>${p.batter}</em> does the most damage <em>${ZNAME[hz]}</em> (+${(hv*100).toFixed(0)} xwOBACON pts above his own zone average).
+    <em>${p.pitcher}</em> leans on his <em>${top.label}</em> (${Math.round(top.usage*100)}% usage) into the <em>${ZNAME[tz]}</em>,
+    and <em>${hotPct}%</em> of his arsenal by usage drifts into zones where ${p.batter.split(' ').slice(-1)[0]} has positive power. High overlap → score <em>${p.score}</em>.`;
+}
+
+function arsenalChips(p){
+  return `<div class="arsenal">`+[...p.arsenal].sort((a,b)=>b.usage-a.usage).map(pt=>
+    `<span class="pchip"><span class="pdot" style="background:${FAMCOLOR[family(pt.type)]}"></span>${pt.type} ${Math.round(pt.usage*100)}% · ${pt.velo}</span>`
+  ).join('')+`</div>`;
+}
+
+function render(){
+  document.getElementById('nSignals').textContent=PICKS.length;
+  const host=document.getElementById('cards');
+  host.innerHTML=PICKS.map(p=>`
+    <div class="card">
+      <div class="card-top">
+        <div class="rankbubble">${p.rank}</div>
+        <div class="who">
+          <div class="bat">${p.batter}<span class="team">${p.team}</span></div>
+          <div class="vs">vs SP <b>${p.pitcher}</b></div>
+          <div class="game mono">${p.game}</div>
+        </div>
+        <div class="scorechip"><div class="n">${p.score}</div><div class="x">Align</div></div>
+      </div>
+      <div class="labwrap">${buildLab(p)}</div>
+      <div class="arsenal-wrap">${arsenalChips(p)}</div>
+      <div class="why">${buildWhy(p)}</div>
+    </div>`).join('');
+
+  // score chart
+  Chart.defaults.color='#a8966f';Chart.defaults.borderColor='rgba(58,47,29,.6)';
+  Chart.defaults.font.family="'JetBrains Mono', monospace";
+  const labels=PICKS.map(p=>`${p.batter.split(' ').slice(-1)[0]} v ${p.pitcher.split(' ').slice(-1)[0]}`);
+  new Chart(document.getElementById('scoreChart'),{
+    type:'bar',
+    data:{labels,datasets:[{label:'Homer Alignment',data:PICKS.map(p=>p.score),
+      backgroundColor:PICKS.map(p=>`rgba(255,176,0,${0.45+0.5*(p.score-95)/5})`),
+      borderColor:'#ffd27f',borderWidth:1,borderRadius:6}]},
+    options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{display:false},tooltip:{callbacks:{title:i=>PICKS[i[0].dataIndex].batter+' vs '+PICKS[i[0].dataIndex].pitcher}}},
+      scales:{x:{min:90,max:100,grid:{color:'rgba(58,47,29,.5)'},title:{display:true,text:'Alignment score (slate percentile)',color:'#7c6c4c'}},
+              y:{grid:{display:false},ticks:{color:'#f3ead6',font:{size:11}}}}}
+  });
+}
+
+function exportCSV(){
+  const head=['rank','score','batter','team','pitcher','game'];
+  const rows=PICKS.map(p=>head.map(h=>p[h]).join(','));
+  const csv=[head.join(','),...rows].join('\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
+  a.download='homer_card_2026-05-31.csv';a.click();
+}
+
+render();
+</script>
+</body>
+</html>

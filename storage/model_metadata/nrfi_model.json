@@ -1,0 +1,33 @@
+{
+  "feature_cols": [
+    "away_starter_strength",
+    "home_starter_strength",
+    "away_lineup_power",
+    "home_lineup_power",
+    "away_lineup_power_rolling",
+    "home_lineup_power_rolling",
+    "park_factor_hand",
+    "weather_boost",
+    "wind_speed_out",
+    "temperature_f",
+    "is_dome",
+    "away_pitcher_barrel_allowed",
+    "home_pitcher_barrel_allowed",
+    "away_pitcher_flyball_rate",
+    "home_pitcher_flyball_rate",
+    "away_pitcher_hr_per_pa",
+    "home_pitcher_hr_per_pa",
+    "away_pitcher_kpct",
+    "home_pitcher_kpct",
+    "away_team_hr_per_pa",
+    "home_team_hr_per_pa",
+    "umpire_hr_rate"
+  ],
+  "target_col": "no_hr",
+  "test_auc": 0.5281,
+  "test_loss": 0.4107,
+  "test_rows": 1931,
+  "total_rows": 9652,
+  "trained_at": "20260601T031918",
+  "file": "nrfi_model_20260601T031918.pkl"
+}

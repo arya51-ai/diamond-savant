@@ -1,0 +1,20 @@
+{
+  "feature_cols": [
+    "projected_strikeouts",
+    "proj_k",
+    "k9",
+    "k_pct",
+    "opp_k_pct",
+    "pitcher_sc_barrel_pct",
+    "pitcher_sc_ev95_pct",
+    "lineup_sc_barrel_pct",
+    "lineup_sc_ev95_pct"
+  ],
+  "target_col": "k",
+  "test_auc": 0.7407,
+  "test_loss": 0.7357,
+  "test_rows": 12,
+  "total_rows": 56,
+  "trained_at": "20260601T031825",
+  "file": "k_prop_model_20260601T031825.pkl"
+}

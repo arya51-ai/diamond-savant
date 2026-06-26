@@ -1,0 +1,20 @@
+{
+  "feature_cols": [
+    "pitcher_hit_rate",
+    "platoon_advantage",
+    "lineup_spot",
+    "team_obp",
+    "park_factor",
+    "pitch_type_avg",
+    "pitcher_barrel_allowed",
+    "pitcher_hard_hit_allowed",
+    "pitch_type_matchup_confidence"
+  ],
+  "target_col": "rbi",
+  "test_auc": 0.3438,
+  "test_loss": 0.6509,
+  "test_rows": 16,
+  "total_rows": 78,
+  "trained_at": "20260601T031845",
+  "file": "rbi_prop_model_20260601T031845.pkl"
+}

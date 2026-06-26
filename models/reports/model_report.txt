@@ -1,0 +1,10 @@
+Diamond Savant Model Report (2026-03-31T17:55:05.569373+00:00)
+dry_run=False test_mode=False force=True model=no_hr
+
+No-HR: version 3 activated
+  rows=87
+  metrics={'accuracy': 1.0, 'auc': 1.0, 'log_loss': 0.0010005003335835341, 'precision': 1.0, 'recall': 1.0, 'f1': 1.0, 'brier': 1.000000000000001e-06}
+  previous_metrics={'accuracy': 0.8666666666666667, 'auc': 0.6239999999999999, 'log_loss': 0.7630635724435094, 'precision': 1.0, 'recall': 0.2, 'f1': 0.3333333333333333, 'brier': 0.13464310699622525}
+  top_features=[{'feature': 'umpire_rating', 'importance': 0.163867}, {'feature': 'home_bullpen_fip', 'importance': 0.109014}, {'feature': 'away_bullpen_fip', 'importance': 0.097007}, {'feature': 'away_bullpen_era', 'importance': 0.095252}, {'feature': 'home_bullpen_k9', 'importance': 0.08054}, {'feature': 'home_bullpen_era', 'importance': 0.075663}, {'feature': 'home_win_prob', 'importance': 0.068085}, {'feature': 'away_bullpen_k9', 'importance': 0.066544}, {'feature': 'umpire_hr_rate', 'importance': 0.061211}, {'feature': 'home_bullpen_whip', 'importance': 0.058861}]
+  shap_summary=[{'feature': 'umpire_rating', 'mean_abs_shap': 1.635166}, {'feature': 'away_bullpen_era', 'mean_abs_shap': 0.620253}, {'feature': 'home_win_prob', 'mean_abs_shap': 0.535072}, {'feature': 'umpire_hr_rate', 'mean_abs_shap': 0.44291}, {'feature': 'home_bullpen_era', 'mean_abs_shap': 0.416817}, {'feature': 'away_bullpen_fip', 'mean_abs_shap': 0.100989}, {'feature': 'home_bullpen_fip', 'mean_abs_shap': 0.087309}, {'feature': 'home_bullpen_k9', 'mean_abs_shap': 0.049107}, {'feature': 'away_bullpen_k9', 'mean_abs_shap': 0.01949}, {'feature': 'away_bullpen_whip', 'mean_abs_shap': 0.016236}]
+  calibration_plot=no_hr_calibration.png

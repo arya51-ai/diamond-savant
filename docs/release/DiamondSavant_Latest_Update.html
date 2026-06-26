@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diamond Savant - Latest Update</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #111827;
+      background: #ffffff;
+      margin: 0;
+      padding: 40px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 32px;
+      margin: 0 0 8px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 28px 0 10px;
+      color: #0f172a;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 6px;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    ul, ol {
+      margin: 8px 0 14px 22px;
+    }
+    li {
+      margin: 6px 0;
+    }
+    .subtitle {
+      color: #475569;
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>Diamond Savant</h1>
+    <p class="subtitle">Latest project summary for the most recent production-ready release.</p>
+
+    <p>Diamond Savant is my production-ready MLB betting analytics platform: a full-stack system built around live prediction, automated retraining, calibrated probabilities, and a polished dashboard experience.</p>
+
+    <p>It combines multiple engines into one product:</p>
+    <ul>
+      <li>a moneyline value engine for finding mispriced sides and CLV opportunities</li>
+      <li>a homerun prop engine driven by batter quality, pitcher vulnerability, park and weather context, and market pricing</li>
+      <li>calibrated prop surfaces for Hits, RBI, K, NRFI, and No-HR</li>
+      <li>a unified frontend and FastAPI backend that tie the whole system together</li>
+    </ul>
+
+    <h2>What It Does</h2>
+    <p>Diamond Savant is more than a model and more than a dashboard. It’s a full operating pipeline that:</p>
+    <ul>
+      <li>fetches and enriches MLB data daily</li>
+      <li>ingests sportsbook odds and manual prop odds</li>
+      <li>builds live player, pitcher, lineup, weather, bullpen, and venue context</li>
+      <li>generates moneyline and prop predictions</li>
+      <li>calibrates heuristic scores into real probabilities</li>
+      <li>compares model probabilities to market prices</li>
+      <li>calculates edge, implied probability, and Kelly-style stake sizing</li>
+      <li>stores predictions, bets, results, and model metadata in SQLite</li>
+      <li>serves a live dashboard and admin health view through FastAPI</li>
+      <li>supports automated retraining, versioning, rollback, backups, and migrations</li>
+    </ul>
+
+    <h2>Core Features</h2>
+    <ul>
+      <li>Live moneyline value-bet detection</li>
+      <li>Live HR prop modeling</li>
+      <li>Actionable Hits and RBI props with odds, edge, and stake</li>
+      <li>Calibrated K, NRFI, and No-HR probabilities</li>
+      <li>Multi-book odds comparison</li>
+      <li>Model-only fallback surfaces when market odds are thin</li>
+      <li>Projected and confirmed lineup support</li>
+      <li>Searchable player intelligence with Statcast-backed metrics</li>
+      <li>Batter vs pitcher context and pitch-type matchup data</li>
+      <li>Pitcher-allowed contact metrics</li>
+      <li>Bullpen fatigue and bullpen strength context</li>
+      <li>Park-factor and venue effects</li>
+      <li>Weather-aware game context</li>
+      <li>Performance tracking, bankroll visibility, streak tracking, and export to JSON and DB</li>
+      <li>Admin health dashboard with model versions, row counts, warnings, and retrain status</li>
+    </ul>
+
+    <h2>What Makes It Strong</h2>
+    <p>What I’m most proud of is that it behaves like an actual product, not a pile of scripts.</p>
+    <ul>
+      <li>The fetch pipeline, feature layer, models, database, API, and frontend all connect cleanly</li>
+      <li>It handles missing data and API failures gracefully</li>
+      <li>It works with both live and fallback or cached data paths</li>
+      <li>The dashboard surfaces multiple engines in one place</li>
+      <li>Predictions include reasoning and context, not just raw scores</li>
+      <li>The system can retrain itself, log metrics, promote only improved models, and roll back when needed</li>
+    </ul>
+
+    <h2>Most Recent Upgrade</h2>
+    <p>The latest release pushed Diamond Savant into a much more production-ready state:</p>
+    <ul>
+      <li>shared feature engineering across live prediction and retraining</li>
+      <li>automated retraining for Moneyline and No-HR models</li>
+      <li>isotonic calibration for HR, Hits, RBI, K, and NRFI probabilities</li>
+      <li>model versioning, metadata tracking, rollback, backups, and migrations</li>
+      <li>richer Statcast integration, including pitcher-allowed metrics and batter pitch-type splits</li>
+      <li>2025 Statcast backfill when early 2026 samples are too thin, with automatic handoff to 2026 data once sufficient sample exists</li>
+      <li>diversified Hits and RBI selections so one game can’t flood the board</li>
+      <li>front-page fallback logic so best HR and value surfaces still display even when market-selected bets are sparse</li>
+      <li>modular frontend support, improved admin tooling, and stronger operational health checks</li>
+    </ul>
+
+    <h2>Tech Stack</h2>
+    <ul>
+      <li>Python</li>
+      <li>FastAPI</li>
+      <li>SQLite</li>
+      <li>HTML, CSS, and JavaScript</li>
+      <li>Charting and dashboard visualization</li>
+      <li>MLB data ingestion and Statcast-style enrichment</li>
+      <li>Custom feature engineering, calibration, and model retraining</li>
+      <li>Sportsbook odds ingestion and market comparison tooling</li>
+    </ul>
+
+    <h2>Short Version</h2>
+    <p>Diamond Savant is my production-ready MLB betting analytics platform: a self-improving, dual-engine system that blends modeling, odds intelligence, data engineering, retraining infrastructure, and polished product design into one deployable application.</p>
+  </div>
+</body>
+</html>

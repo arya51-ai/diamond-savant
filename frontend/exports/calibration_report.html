@@ -1,0 +1,59 @@
+<!doctype html><html lang=en><head><meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Diamond Savant — Calibration Report</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#0b0f1a;--card:#141a2b;--line:#1f2940;--txt:#e8eaf6;--mut:#7c8aa5;--good:#00e676;--cyan:#00d4ff;--warn:#ffd740;--bad:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;padding:24px;max-width:1100px;margin:auto}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--mut);margin:0 0 20px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.k{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.5px}.v{font-size:24px;font-weight:700;margin-top:4px}
+.v small{font-size:12px;color:var(--mut);font-weight:400}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px}@media(max-width:760px){.charts{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.panel h2{font-size:14px;margin:0 0 12px;color:var(--cyan)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:600;font-size:11px;text-transform:uppercase}
+.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--warn);border-radius:8px;padding:14px;color:#cdd6ee;font-size:13px;margin-top:16px}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:600}.ok{background:rgba(0,230,118,.15);color:var(--good)}.mid{background:rgba(255,215,64,.15);color:var(--warn)}
+</style></head><body>
+<h1>Calibration Report — Game-Winner Model</h1>
+<p class=sub id=sub></p>
+<div class=grid id=cards></div>
+<div class=charts>
+  <div class=panel><h2>Reliability diagram (predicted vs actual)</h2><canvas id=rel height=220></canvas></div>
+  <div class=panel><h2>Predicted-probability distribution</h2><canvas id=hist height=220></canvas></div>
+</div>
+<div class=panel><h2>Stability segments</h2><table id=segs></table></div>
+<div class=note id=interp></div>
+<script>
+const D={"range": "2025-08-17 \u2192 2026-05-28", "N": 1927, "base": 0.5314, "auc": 0.5363, "brier": 0.2477, "logloss": 0.6886, "ece": 0.0299, "mce": 0.0679, "rel": 0.0012, "res": 0.0019, "unc": 0.249, "slope": 0.876, "intercept": 0.071, "bins": [{"n": 161, "pred": 0.4248442103061795, "actual": 0.453416149068323, "lo": 0.376517267489978, "hi": 0.530315030646668}, {"n": 161, "pred": 0.4681848787939377, "actual": 0.5031055900621118, "lo": 0.425872260076781, "hi": 0.5803389200474426}, {"n": 161, "pred": 0.48607063193915256, "actual": 0.5341614906832298, "lo": 0.4571071489570113, "hi": 0.6112158324094483}, {"n": 161, "pred": 0.5004271254198629, "actual": 0.5093167701863354, "lo": 0.43209535984456426, "hi": 0.5865381805281065}, {"n": 161, "pred": 0.5103886370527878, "actual": 0.4906832298136646, "lo": 0.41346181947189353, "hi": 0.5679046401554356}, {"n": 161, "pred": 0.5179472214878701, "actual": 0.5590062111801242, "lo": 0.4823110991107324, "hi": 0.635701323249516}, {"n": 161, "pred": 0.5237226601356212, "actual": 0.5590062111801242, "lo": 0.4823110991107324, "hi": 0.635701323249516}, {"n": 160, "pred": 0.5293121605070017, "actual": 0.50625, "lo": 0.42878025035941447, "hi": 0.5837197496405855}, {"n": 160, "pred": 0.5366690946258131, "actual": 0.50625, "lo": 0.42878025035941447, "hi": 0.5837197496405855}, {"n": 160, "pred": 0.5446015871053589, "actual": 0.6125, "lo": 0.537010772705637, "hi": 0.6879892272943631}, {"n": 160, "pred": 0.5564705635388971, "actual": 0.54375, "lo": 0.4665713542527792, "hi": 0.6209286457472207}, {"n": 160, "pred": 0.5921350660253569, "actual": 0.6, "lo": 0.5240895264143346, "hi": 0.6759104735856654}], "segs": [{"label": "2025 (holdout)", "n": 613, "auc": 0.5344, "brier": 0.2475, "ece": 0.0568, "pred": 0.518, "actual": 0.5334}, {"label": "2026 (current season)", "n": 1314, "auc": 0.5374, "brier": 0.2479, "ece": 0.0209, "pred": 0.5148, "actual": 0.5304}, {"label": "model leans home (p\u2265.525)", "n": 853, "auc": 0.5273, "brier": 0.2454, "ece": 0.0238, "pred": 0.5502, "actual": 0.558}, {"label": "model leans away (p\u2264.475)", "n": 290, "auc": 0.5238, "brier": 0.2485, "ece": 0.0259, "pred": 0.4431, "actual": 0.469}, {"label": "toss-ups (.475\u2013.525)", "n": 784, "auc": 0.4991, "brier": 0.2501, "ece": 0.0262, "pred": 0.5053, "actual": 0.5255}], "hist": [1, 1, 1, 11, 33, 90, 89, 137, 186, 299, 431, 310, 205, 66, 16, 8, 6, 6, 5, 5, 6], "hist_edges": [0.35, 0.367, 0.383, 0.4, 0.417, 0.433, 0.45, 0.467, 0.483, 0.5, 0.517, 0.533, 0.55, 0.567, 0.583, 0.6, 0.617, 0.633, 0.65, 0.667, 0.683, 0.7]};
+const f=x=>(x*100).toFixed(1)+'%';
+document.getElementById('sub').textContent=`Out-of-sample holdout ${D.range} · ${D.N} games · base home-win ${f(D.base)}`;
+const cal = Math.abs(D.slope-1)<0.25 && Math.abs(D.intercept)<0.25 && D.ece<0.04;
+const cards=[
+ ['Holdout games',D.N,''],['AUC',D.auc,'discrimination'],
+ ['Brier',D.brier,'(.25 = coin flip)'],
+ ['ECE',D.ece,'avg calib. gap'],['MCE',D.mce,'worst bin gap'],
+ ['Calib. slope',D.slope,'ideal 1.00'],['Calib. intercept',(D.intercept>=0?'+':'')+D.intercept,'ideal 0.00'],
+ ['Resolution',D.res,'separates? (↑)'],
+];
+document.getElementById('cards').innerHTML=cards.map(c=>`<div class=card><div class=k>${c[0]}</div><div class=v>${c[1]} <small>${c[2]}</small></div></div>`).join('');
+const grid={color:'rgba(255,255,255,.05)'},tick={color:'#7c8aa5'};
+new Chart(rel,{data:{labels:D.bins.map(b=>b.pred.toFixed(3)),datasets:[
+ {type:'line',label:'Perfect calibration',data:D.bins.map(b=>({x:b.pred,y:b.pred})),borderColor:'#7c8aa5',borderDash:[6,4],pointRadius:0,fill:false},
+ {type:'scatter',label:'Actual win rate',data:D.bins.map(b=>({x:b.pred,y:b.actual})),backgroundColor:'#00e676',pointRadius:5},
+ {type:'line',label:'95% CI low',data:D.bins.map(b=>({x:b.pred,y:b.lo})),borderColor:'rgba(0,212,255,.35)',pointRadius:0,fill:false},
+ {type:'line',label:'95% CI high',data:D.bins.map(b=>({x:b.pred,y:b.hi})),borderColor:'rgba(0,212,255,.35)',pointRadius:0,fill:'-1',backgroundColor:'rgba(0,212,255,.07)'},
+]},options:{plugins:{legend:{labels:{color:'#e8eaf6',boxWidth:12,font:{size:10}}}},scales:{x:{type:'linear',min:.4,max:.65,title:{display:true,text:'Predicted home-win prob',color:'#7c8aa5'},ticks:tick,grid},y:{min:.3,max:.75,title:{display:true,text:'Actual win rate',color:'#7c8aa5'},ticks:tick,grid}}}});
+new Chart(hist,{type:'bar',data:{labels:D.hist_edges.slice(0,-1).map(e=>e.toFixed(2)),datasets:[{label:'games',data:D.hist,backgroundColor:'rgba(0,212,255,.5)'}]},options:{plugins:{legend:{display:false}},scales:{x:{ticks:tick,grid},y:{ticks:tick,grid}}}});
+document.getElementById('segs').innerHTML='<tr><th>Segment</th><th>n</th><th>Pred</th><th>Actual</th><th>ECE</th><th>Brier</th><th>AUC</th></tr>'+
+ D.segs.map(s=>s.note?`<tr><td>${s.label}</td><td>${s.n}</td><td colspan=5 style="color:#7c8aa5">${s.note}</td></tr>`:
+ `<tr><td>${s.label}</td><td>${s.n}</td><td>${f(s.pred)}</td><td>${f(s.actual)}</td><td>${s.ece}</td><td>${s.brier}</td><td>${s.auc??'—'}</td></tr>`).join('');
+document.getElementById('interp').innerHTML=
+ `<b>Read:</b> ${cal?'<span class="pill ok">WELL CALIBRATED</span>':'<span class="pill mid">PARTIAL</span>'} `+
+ `Slope ${D.slope} (ideal 1.0), intercept ${D.intercept} (ideal 0.0), ECE ${(D.ece*100).toFixed(2)}%. `+
+ `The reliability points hug the diagonal, so the model's stated probabilities are trustworthy — when it says 56%, ~56% win. `+
+ `<b>But calibration ≠ profit:</b> a perfectly calibrated model that agrees with the market has no edge. Low <b>resolution</b> (${D.res}) confirms it barely separates winners from losers beyond the base rate. Use these probabilities for honest decision-making, not as a license to beat the line.`;
+</script></body></html>

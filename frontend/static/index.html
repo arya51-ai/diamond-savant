@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diamond Savant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Diamond Savant</p>
+        <h1>Production Dashboard</h1>
+        <p class="subtle">ML value, HR props, calibrated hit/RBI boards, health, and 7-day engine trends.</p>
+      </div>
+      <div class="topbar-actions">
+        <button id="refreshBtn" class="button">Refresh</button>
+        <a class="button button-ghost" href="/legacy">Legacy UI</a>
+      </div>
+    </header>
+
+    <section id="authCard" class="panel auth-panel hidden">
+      <div>
+        <h2>Sign In</h2>
+        <p class="subtle">Authentication is optional locally and enforced when `DS_REQUIRE_AUTH=true`.</p>
+      </div>
+      <form id="authForm" class="auth-form">
+        <input id="usernameInput" type="text" placeholder="Username" autocomplete="username">
+        <input id="passwordInput" type="password" placeholder="Password" autocomplete="current-password">
+        <div class="auth-actions">
+          <button type="button" id="loginBtn" class="button">Login</button>
+          <button type="button" id="registerBtn" class="button button-ghost">Register</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="banner" class="banner hidden"></section>
+
+    <section class="metrics-grid">
+      <article class="metric-card">
+        <span class="metric-label">Version</span>
+        <strong id="versionValue">--</strong>
+      </article>
+      <article class="metric-card">
+        <span class="metric-label">Games</span>
+        <strong id="gamesValue">--</strong>
+      </article>
+      <article class="metric-card">
+        <span class="metric-label">ML Streak</span>
+        <strong id="mlStreakValue">--</strong>
+      </article>
+      <article class="metric-card">
+        <span class="metric-label">HR Streak</span>
+        <strong id="hrStreakValue">--</strong>
+      </article>
+      <article class="metric-card">
+        <span class="metric-label">Last Updated</span>
+        <strong id="updatedValue">--</strong>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Value Bets</h2>
+            <p class="subtle">Best ML edges ranked by model probability and market gap.</p>
+          </div>
+          <span class="pill" id="valueCount">0 rows</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Game</th>
+                <th>Team</th>
+                <th>Model %</th>
+                <th>Market</th>
+                <th>Edge %</th>
+                <th>Stake</th>
+              </tr>
+            </thead>
+            <tbody id="valueRows" class="loading-skeleton"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>HR Props</h2>
+            <p class="subtle">Best available or model-only HR surfaces with park and Statcast context.</p>
+          </div>
+          <span class="pill hr" id="hrCount">0 rows</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Player</th>
+                <th>Team</th>
+                <th>Best Odds</th>
+                <th>Book</th>
+                <th>Edge %</th>
+                <th>Score</th>
+              </tr>
+            </thead>
+            <tbody id="hrRows" class="loading-skeleton"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Hits Props</h2>
+            <p class="subtle">Calibrated hit probability with manual odds overrides when available.</p>
+          </div>
+          <input id="hitSearch" type="search" class="search" placeholder="Filter hitters">
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Batter</th>
+                <th>Team</th>
+                <th>Model %</th>
+                <th>Odds</th>
+                <th>Edge %</th>
+                <th>Reason</th>
+              </tr>
+            </thead>
+            <tbody id="hitRows" class="loading-skeleton"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>RBI Props</h2>
+            <p class="subtle">Lineup-driven RBI board with deeper context in the legacy detail view.</p>
+          </div>
+          <input id="rbiSearch" type="search" class="search" placeholder="Filter RBI props">
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Batter</th>
+                <th>Team</th>
+                <th>Model %</th>
+                <th>Odds</th>
+                <th>Edge %</th>
+                <th>Lineup</th>
+              </tr>
+            </thead>
+            <tbody id="rbiRows" class="loading-skeleton"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Performance</h2>
+            <p class="subtle">7-day cumulative P/L for the CLV and HR engines.</p>
+          </div>
+        </div>
+        <div id="chartEmpty" class="empty-state hidden">No settled 7-day history yet.</div>
+        <svg id="performanceChart" class="chart" viewBox="0 0 640 260" preserveAspectRatio="none"></svg>
+      </article>
+
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>System Health</h2>
+            <p class="subtle">Versioning, warnings, retrain freshness, and row counts.</p>
+          </div>
+        </div>
+        <div id="healthList" class="health-list loading-skeleton"></div>
+      </article>
+    </section>
+  </div>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

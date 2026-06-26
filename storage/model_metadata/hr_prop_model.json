@@ -1,0 +1,23 @@
+{
+  "feature_cols": [
+    "batter_power_score",
+    "ops_score",
+    "split_ops",
+    "adjusted_ops",
+    "platoon_bonus",
+    "component_barrel",
+    "component_ev",
+    "component_xwoba",
+    "component_hrpa",
+    "pitcher_vulnerability",
+    "park_factor",
+    "wind_mph",
+    "temp_f",
+    "roof_open"
+  ],
+  "target_col": "hit_hr",
+  "test_auc": 0.0,
+  "total_rows": 210,
+  "trained_at": "20260601T031737",
+  "file": "hr_prop_model_20260601T031737.pkl"
+}

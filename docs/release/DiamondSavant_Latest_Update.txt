@@ -1,0 +1,83 @@
+Diamond Savant
+Latest project summary for the most recent production-ready release.
+
+Diamond Savant is my production-ready MLB betting analytics platform: a full-stack
+system built around live prediction, automated retraining, calibrated probabilities,
+and a polished dashboard experience.
+
+It combines multiple engines into one product:
+- a moneyline value engine for finding mispriced sides and CLV opportunities
+- a homerun prop engine driven by batter quality, pitcher vulnerability, park and
+  weather context, and market pricing
+- calibrated prop surfaces for Hits, RBI, K, NRFI, and No-HR
+- a unified frontend and FastAPI backend that tie the whole system together
+
+What It Does
+Diamond Savant is more than a model and more than a dashboard. It is a full
+operating pipeline that:
+- fetches and enriches MLB data daily
+- ingests sportsbook odds and manual prop odds
+- builds live player, pitcher, lineup, weather, bullpen, and venue context
+- generates moneyline and prop predictions
+- calibrates heuristic scores into real probabilities
+- compares model probabilities to market prices
+- calculates edge, implied probability, and Kelly-style stake sizing
+- stores predictions, bets, results, and model metadata in SQLite
+- serves a live dashboard and admin health view through FastAPI
+- supports automated retraining, versioning, rollback, backups, and migrations
+
+Core Features
+- Live moneyline value-bet detection
+- Live HR prop modeling
+- Actionable Hits and RBI props with odds, edge, and stake
+- Calibrated K, NRFI, and No-HR probabilities
+- Multi-book odds comparison
+- Model-only fallback surfaces when market odds are thin
+- Projected and confirmed lineup support
+- Searchable player intelligence with Statcast-backed metrics
+- Batter vs pitcher context and pitch-type matchup data
+- Pitcher-allowed contact metrics
+- Bullpen fatigue and bullpen strength context
+- Park-factor and venue effects
+- Weather-aware game context
+- Performance tracking, bankroll visibility, streak tracking, and export to JSON and DB
+- Admin health dashboard with model versions, row counts, warnings, and retrain status
+
+What Makes It Strong
+What I am most proud of is that it behaves like an actual product, not a pile of scripts.
+- The fetch pipeline, feature layer, models, database, API, and frontend all connect cleanly
+- It handles missing data and API failures gracefully
+- It works with both live and fallback or cached data paths
+- The dashboard surfaces multiple engines in one place
+- Predictions include reasoning and context, not just raw scores
+- The system can retrain itself, log metrics, promote only improved models, and roll back
+  when needed
+
+Most Recent Upgrade
+The latest release pushed Diamond Savant into a much more production-ready state:
+- shared feature engineering across live prediction and retraining
+- automated retraining for Moneyline and No-HR models
+- isotonic calibration for HR, Hits, RBI, K, and NRFI probabilities
+- model versioning, metadata tracking, rollback, backups, and migrations
+- richer Statcast integration, including pitcher-allowed metrics and batter pitch-type splits
+- 2025 Statcast backfill when early 2026 samples are too thin, with automatic handoff to
+  2026 data once sufficient sample exists
+- diversified Hits and RBI selections so one game cannot flood the board
+- front-page fallback logic so best HR and value surfaces still display even when
+  market-selected bets are sparse
+- modular frontend support, improved admin tooling, and stronger operational health checks
+
+Tech Stack
+- Python
+- FastAPI
+- SQLite
+- HTML, CSS, and JavaScript
+- Charting and dashboard visualization
+- MLB data ingestion and Statcast-style enrichment
+- Custom feature engineering, calibration, and model retraining
+- Sportsbook odds ingestion and market comparison tooling
+
+Short Version
+Diamond Savant is my production-ready MLB betting analytics platform: a self-improving,
+dual-engine system that blends modeling, odds intelligence, data engineering, retraining
+infrastructure, and polished product design into one deployable application.

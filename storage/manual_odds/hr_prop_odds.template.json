@@ -1,0 +1,16 @@
+{
+  "hr_props": [
+    {
+      "player": "Aaron Judge",
+      "game_pk": 123456,
+      "odds": 450,
+      "sportsbook": "fanduel"
+    },
+    {
+      "player": "Shohei Ohtani",
+      "game_pk": 123457,
+      "odds": 390,
+      "sportsbook": "draftkings"
+    }
+  ]
+}
