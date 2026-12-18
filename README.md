@@ -1,36 +1,20 @@
 # Diamond Savant
 
-Diamond Savant is a production-oriented MLB sports analysis platform with:
+Diamond Savant is an MLB stats and prop-model project. Current version: `3.0.0`.
+
+The stack is a FastAPI backend, a SQLite database, and a static frontend. The primary UI is at `/`. A richer legacy dashboard is at `/legacy`.
+
+The tooling is production-oriented:
 
 - daily MLB snapshot generation and player enrichment
 - ML, HR, Hits, RBI, K, NRFI, and No-HR model surfaces
-- retraining, calibration, migration, backup, and rollback tooling
-- a FastAPI backend with health/admin visibility
-- a modular static frontend at `/` and the richer legacy dashboard at `/legacy`
-
-Current version: `3.0.0`
-
-## Project Layout
-
-The repo is now organized to be easier for both developers and LLMs to navigate:
-
-- `frontend/html/`: primary dashboard HTML files and legacy UI variants
-- `frontend/static/`: modular frontend assets
-- `frontend/exports/`: generated `ds_player_data.js` and `ds_value_signals.json`
-- `storage/db/`: SQLite databases
-- `storage/logs/`: runtime logs
-- `storage/backups/`: automatic DB backups
-- `storage/manual_odds/`: manual odds inputs and HR odds snapshots
-- `models/artifacts/`: versioned trained models
-- `models/datasets/`: training datasets
-- `models/reports/`: calibration plots and model reports
-- `docs/`: project documentation and release notes
-- `skills/`: local workflow skills
+- retraining, calibration, migration, backup, and rollback
+- health and admin visibility on the FastAPI backend
 
 ## Setup
 
 ```bash
-git clone https://github.com/yourusername/diamond-savant.git
+git clone https://github.com/arya51-ai/diamond-savant.git
 cd diamond-savant
 python3 -m venv .venv
 source .venv/bin/activate
@@ -50,7 +34,22 @@ Important environment variables:
 - `DS_LOG_LEVEL`
 - `DATA_DIR`
 
-## Running The Pipeline
+## Project layout
+
+- `frontend/html/`: primary dashboard HTML files and legacy UI variants
+- `frontend/static/`: modular frontend assets
+- `frontend/exports/`: generated `ds_player_data.js` and `ds_value_signals.json`
+- `storage/db/`: SQLite databases
+- `storage/logs/`: runtime logs
+- `storage/backups/`: automatic DB backups
+- `storage/manual_odds/`: manual odds inputs and HR odds snapshots
+- `models/artifacts/`: versioned trained models
+- `models/datasets/`: training datasets
+- `models/reports/`: calibration plots and model reports
+- `docs/`: project documentation and release notes
+- `skills/`: local workflow skills
+
+## Running the pipeline
 
 ```bash
 python3 run_all.py
@@ -70,11 +69,11 @@ What `run_all.py` does:
 1. applies pending migrations
 2. fetches MLB data and regenerates `ds_player_data.js`
 3. creates a timestamped database backup before retraining
-4. retrains/calibrates models when enabled
+4. retrains and calibrates models when enabled
 5. builds `ds_value_signals.json`
 6. optionally starts the FastAPI server
 
-## Running The App
+## Running the app
 
 ```bash
 python3 ds_server.py
@@ -102,9 +101,9 @@ curl -X POST http://localhost:8000/auth/register \
   -d '{"username":"demo","password":"supersecret"}'
 ```
 
-## Main API Endpoints
+## Main API endpoints
 
-- `GET /health`: health + version + model metadata + warnings
+- `GET /health`: health, version, model metadata, and warnings
 - `GET /api/dashboard`: unified dashboard payload
 - `GET /api/performance/history`: 7-day performance metrics and model accuracy
 - `GET /api/weather?lat=...&lon=...`: live weather with fallback
@@ -116,7 +115,7 @@ curl -X POST http://localhost:8000/auth/register \
 - `GET /api/rbi-props`
 - `GET /api/model-info`
 
-## Static Frontend
+## Static frontend
 
 The modular frontend lives in:
 
@@ -124,18 +123,18 @@ The modular frontend lives in:
 - [styles.css](frontend/static/styles.css)
 - [app.js](frontend/static/app.js)
 
-It focuses on:
+It shows:
 
 - value signals
 - HR props
-- hit/RBI boards
+- hit and RBI boards
 - 7-day performance chart
-- health/warnings
+- health and warnings
 - optional auth
 
 The legacy full-detail UI remains at [DiamondSavant_Ultimate.html](frontend/html/DiamondSavant_Ultimate.html).
 
-## Data Generation
+## Data generation
 
 Generate the player snapshot directly:
 
@@ -202,27 +201,27 @@ Current coverage includes:
 - feature defaults
 - model artifact resolution
 - migrations
-- auth/manual-odds flow
-- health/dashboard endpoint shape
+- auth and manual-odds flow
+- health and dashboard endpoint shape
 - No-HR feature backfill and training smoke coverage
 
 ## Troubleshooting
 
 - Missing CSVs: `fetch_mlb_data.py` logs a warning and continues with defaults.
 - Missing tables: run `python3 migrate_db.py`.
-- Empty odds: save manual Hit/RBI odds through the dashboard or `POST /api/manual-odds`.
-- Blank front page panels: `ds_value_signals.json` and `/api/dashboard` now fall back to model-only ML and HR surfaces when no bettable rows exist.
+- Empty odds: save manual Hit and RBI odds through the dashboard or `POST /api/manual-odds`.
+- Blank front page panels: `ds_value_signals.json` and `/api/dashboard` fall back to model-only ML and HR surfaces when no bettable rows exist.
 - Weather unavailable: the backend returns a static fallback payload when the weather provider or network is unavailable.
 
-## Advanced No-HR Model
+## Advanced No-HR model
 
-The No-HR model now uses a wider game-context feature set than the original prototype. In addition to pitcher HR suppression and lineup power, it includes:
+The No-HR model uses a wider game-context feature set than the original prototype. In addition to pitcher HR suppression and lineup power, it includes:
 
 - pitcher flyball rate, K%, recent HR/9, and contact-quality suppression
 - team K%, team HR/PA, and team HR-allowed/PA context
 - rolling lineup power
 - umpire HR tendency and catcher HR suppression
-- wind out, temperature, humidity, precipitation, dome/night flags, and playoff context
+- wind out, temperature, humidity, precipitation, dome and night flags, and playoff context
 
 Training notes:
 
@@ -231,12 +230,12 @@ Training notes:
 - retraining applies isotonic calibration and writes metrics plus top features to [model_report.txt](model_report.txt)
 - the No-HR calibration curve is saved as [no_hr_calibration.png](no_hr_calibration.png)
 
-Prediction/export notes:
+Prediction and export notes:
 
-- every game payload in [ds_value_signals.json](ds_value_signals.json) now includes `no_hr_prob`
-- if live HR or ML odds are unavailable, exports still include model-ranked fallback rows so the frontend remains actionable instead of blank
+- every game payload in [ds_value_signals.json](ds_value_signals.json) includes `no_hr_prob`
+- if live HR or ML odds are unavailable, exports still include model-ranked fallback rows so the frontend has rows to show
 
-## Important Paths
+## Important paths
 
 - [run_all.py](run_all.py)
 - [ds_server.py](ds_server.py)
